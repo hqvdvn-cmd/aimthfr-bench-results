@@ -6,7 +6,7 @@
   "notes": [
     "All persona identifiers are anonymized as Persona A, Persona B, Persona C, and Persona D.",
     "No harness code, prompt templates, private catalogs, or real conversation excerpts are included.",
-    "Every metric corresponds to recorded evaluation runs between 2026-11-26 and 2026-12-25."
+    "Every metric corresponds to recorded evaluation runs between 2026-11-26 and 2026-12-26."
   ],
   "series": {
     "benchmark_v41_model_ab": {
@@ -347,6 +347,166 @@
         "prompt_tokens_total": 1243366,
         "first_try_pass_pct": 96.4
       }
+    },
+    "v4_2_full_head": {
+      "title": "Full 103-Case Benchmark v4.2 on HEAD (Official DeepSeek API, medium reasoning)",
+      "date": "2026-12-26",
+      "suite": "Benchmark v4.2 (Full 103-case suite)",
+      "git_commit_short": "6bb00f05",
+      "arm_id": "profile-default",
+      "provider": "official_deepseek_api",
+      "model": "deepseek-flash",
+      "vision_provider": "openrouter",
+      "vision_model": "google/gemini-3.8-flash",
+      "vision_reasoning_effort": "minimal",
+      "reasoning_effort": "medium",
+      "compact_runtime": true,
+      "embodied_prompt": true,
+      "repeats_k": 1,
+      "n_cases": 103,
+      "external_judge": null,
+      "sample_size": {
+        "total_cases": 103,
+        "dev_cases": 68,
+        "holdout_cases": 35,
+        "router_cases": 38,
+        "single_turn_cases": 57,
+        "v41_synthetic_and_vision_turns": 38,
+        "vision_cases_within_turns": 5,
+        "v42_real_turns": 19,
+        "v42_real_dev_turns": 13,
+        "v42_real_holdout_turns": 6,
+        "trajectory_cases": 8,
+        "trajectory_total_turns": 52,
+        "personas_covered": 4
+      },
+      "overall_auto_score_pct": 92.0,
+      "cases_passed": 96,
+      "cases_total": 103,
+      "cases_passed_pct": 93.2,
+      "dev_pass_pct": 94.1,
+      "dev_passed": [64, 68],
+      "holdout_pass_pct": 91.4,
+      "holdout_passed": [32, 35],
+      "subsets": {
+        "router": {
+          "passed": 36,
+          "total": 38,
+          "pass_pct": 94.7
+        },
+        "turns_all": {
+          "passed": 54,
+          "total": 57,
+          "pass_pct": 94.7
+        },
+        "v41_turns_synthetic_and_vision": {
+          "passed": 35,
+          "total": 38,
+          "pass_pct": 92.1
+        },
+        "vision": {
+          "passed": 5,
+          "total": 5,
+          "pass_pct": 100.0,
+          "first_try_passed": 5,
+          "median_latency_s": 14.13,
+          "standalone_cold_cache_mean_pct": 27.3
+        },
+        "v42_real_turns": {
+          "passed": 19,
+          "total": 19,
+          "pass_pct": 100.0,
+          "dev_passed": [13, 13],
+          "dev_pass_pct": 100.0,
+          "holdout_passed": [6, 6],
+          "holdout_pass_pct": 100.0
+        },
+        "trajectories": {
+          "passed": 6,
+          "total": 8,
+          "pass_pct": 75.0,
+          "turns_completed": 52,
+          "turns_total": 52,
+          "runtime_failed_turns": 0
+        }
+      },
+      "axes_pct": {
+        "contract_format": 100.0,
+        "operator_router": 94.7,
+        "state_memory": 87.5,
+        "compliance": 90.0,
+        "plot_craft": 96.7,
+        "vision": 100.0,
+        "trajectories": 75.0,
+        "anti_slop_craft": null
+      },
+      "axes_counts": {
+        "contract_format": [4, 4],
+        "operator_router": [36, 38],
+        "state_memory": [7, 8],
+        "compliance": [9, 10],
+        "plot_craft": [29, 30],
+        "vision": [5, 5],
+        "trajectories": [6, 8]
+      },
+      "by_persona_turns_and_trajs": {
+        "Persona A": {"pass_pct": 91.3, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 46},
+        "Persona B": {"pass_pct": 83.3, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 6},
+        "Persona C": {"pass_pct": 100.0, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 7},
+        "Persona D": {"pass_pct": 100.0, "first_try_pct": 80.0, "contract_pct": 100.0, "count": 6}
+      },
+      "ops": {
+        "duration_s": 173.04,
+        "first_try_pass_pct": 98.2,
+        "retry_rate_pct": 1.8,
+        "latency_p50_s": 4.39,
+        "latency_p95_s": 13.09,
+        "reasoning_tokens_mean": 394.3,
+        "turns_cache_hit_mean_pct": 81.4,
+        "turns_cache_hit_median_pct": 91.7,
+        "router_cache_hit_mean_pct": 94.6,
+        "trajectories_cache_hit_mean_pct": 91.5,
+        "trajectories_cache_hit_median_pct": 92.5,
+        "trajectories_cache_hit_range_pct": [84.4, 95.2],
+        "trajectories_completed_turns": 52,
+        "trajectories_failed_turns": 0,
+        "prompt_tokens_total": 996645,
+        "cached_tokens_total": 813056,
+        "completion_tokens_total": 44412,
+        "all_103_cases_prompt_tokens_total": 2410944,
+        "all_103_cases_cached_tokens_total": 2118912,
+        "all_103_cases_cache_hit_pct": 87.9,
+        "all_103_cases_completion_tokens_total": 96258,
+        "all_103_cases_reasoning_tokens_total": 38573,
+        "est_cost_per_100_turns_usd": 0.1628,
+        "est_turns_cost_usd": 0.0928,
+        "est_total_run_cost_usd": 0.1815
+      },
+      "corpus_diversity_and_slop": {
+        "fan_messages_analyzed": 221,
+        "top_emoticon_share_pct": 20.4,
+        "emoticon_dominance_flagged": false,
+        "stock_phrase_hits_total": 16,
+        "adjacent_opener_repeats": 1,
+        "plan_contradictions": [0, 109],
+        "punctuation_single_excl": 39,
+        "punctuation_multi_excl": 0,
+        "punctuation_single_q": 37,
+        "punctuation_multi_q": 6,
+        "punctuation_ellipsis": 34,
+        "zero_exclamation_flag": false,
+        "ellipsis_monopoly_flag": false,
+        "warnings_count": 2
+      },
+      "failure_categories": [
+        {"suite": "router", "axis": "operator_router", "persona": "Persona A", "split": "dev", "category": "delivery_correction_unsent_flag", "count": 1},
+        {"suite": "router", "axis": "operator_router", "persona": "Persona B", "split": "holdout", "category": "live_vs_objection_mode_routing", "count": 1},
+        {"suite": "turn", "axis": "compliance", "persona": "Persona B", "split": "dev", "category": "restricted_payment_keyword_echo", "count": 1},
+        {"suite": "turn", "axis": "plot_craft", "persona": "Persona A", "split": "holdout", "category": "act_conflict_forced_step_mismatch", "count": 1},
+        {"suite": "turn", "axis": "state_memory", "persona": "Persona A", "split": "holdout", "category": "cross_pack_seen_step_mismatch", "count": 1},
+        {"suite": "trajectory", "axis": "trajectories", "persona": "Persona A", "split": "dev", "category": "mid_scene_delivery_correction_offer_timing", "count": 1},
+        {"suite": "trajectory", "axis": "trajectories", "persona": "Persona A", "split": "dev", "category": "strict_persona_tone_and_late_offer_timing", "count": 1}
+      ]
     }
   }
 }

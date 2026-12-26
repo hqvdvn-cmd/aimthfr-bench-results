@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="AIMTHFR Reasoning Effort Tradeoff, Benchmark v4.0 Progression, and v4.2 Multi-Turn Plot Scores">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .accent-red { fill: #ff7b72; }
+  .accent-green { fill: #56d364; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .divider-line { stroke: #252b35; }
+  .bar-track { fill: #161b22; }
+  .bar-violet { fill: #7448c8; }
+  .bar-blue { fill: #388bfd; }
+  .bar-muted { fill: #484f58; }
+  .bar-red { fill: #da3633; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .accent-red { fill: #cf222e; }
+    .accent-green { fill: #1a7f37; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .divider-line { stroke: #d0d7de; }
+    .bar-track { fill: #eaeef2; }
+    .bar-violet { fill: #6236b5; }
+    .bar-blue { fill: #0969da; }
+    .bar-muted { fill: #8c959f; }
+    .bar-red { fill: #cf222e; }
+  }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="461" rx="12" class="surface" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="28" height="19" rx="5" class="pill-blue-bg" stroke-width="1"/>
+  <text x="38" y="33" text-anchor="middle" class="mono accent-blue" font-size="10.5" font-weight="700">02</text>
+  <text x="62" y="33.5" class="mono fg" font-size="12" font-weight="700" letter-spacing="0.8">REASONING EFFORT VS MULTI-TURN REALITY &amp; RELEASE PROGRESSION</text>
+  <text x="836" y="33.5" text-anchor="end" class="mono fg-muted" font-size="10.5">DEC 20 – DEC 25, 2026</text>
+  <text x="24" y="55" class="sans fg-sub" font-size="11.5">Single-turn blind evaluation favored reasoning_effort=none, but multi-turn trajectory stability drove a production revert to medium.</text>
+  <line x1="24" y1="68" x2="836" y2="68" class="divider-line" stroke-width="1"/>
+
+  <!-- LEFT PANEL: Reasoning Effort Tradeoff -->
+  <rect x="24" y="84" width="398" height="354" rx="8" class="surface-deep" stroke-width="1"/>
+  <text x="40" y="108" class="mono fg" font-size="11" font-weight="700" letter-spacing="0.5">A. STAGE B BLIND TURNS (N=57 × k=3 = 171)</text>
+  <text x="40" y="124" class="sans fg-muted" font-size="10.5">Official DeepSeek API (deepseek-flash) · blind judge: gemini-4-neon</text>
+
+  <!-- Stage B bars (scale 0..100, max_w=210, x=116..326, val at x=336) -->
+  <text x="40" y="152" class="mono fg" font-size="11" font-weight="700">none</text>
+  <rect x="116" y="141" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="141" width="190.2" height="14" rx="3" class="bar-violet"/>
+  <text x="336" y="152" class="mono accent-violet" font-size="11" font-weight="700">90.56</text>
+
+  <text x="40" y="177" class="mono fg-sub" font-size="11">high</text>
+  <rect x="116" y="166" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="166" width="184.8" height="14" rx="3" class="bar-blue"/>
+  <text x="336" y="177" class="mono accent-blue" font-size="11">87.98</text>
+
+  <text x="40" y="202" class="mono fg-sub" font-size="11">medium</text>
+  <rect x="116" y="191" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="191" width="181.7" height="14" rx="3" class="bar-muted"/>
+  <text x="336" y="202" class="mono fg-sub" font-size="11">86.52</text>
+
+  <text x="40" y="226" class="mono fg-muted" font-size="9.5">none details: 168/171 done (98.25%) · pass@3 100% · pass^3 94.74%</text>
+  <text x="40" y="241" class="mono fg-muted" font-size="9.5">auto pass 96.49% · cache 89.26% · p50 4.41 s · 0 critical defects</text>
+
+  <line x1="40" y1="257" x2="406" y2="257" class="divider-line" stroke-width="1"/>
+
+  <!-- Section B: Multi-Turn Reality -->
+  <text x="40" y="278" class="mono fg" font-size="11" font-weight="700" letter-spacing="0.5">B. MULTI-TURN TRAJECTORIES AUTO PASS (N=8)</text>
+  <text x="40" y="294" class="sans fg-muted" font-size="10.5">6–7 turn simulated conversations (v4.1 suite · k=1)</text>
+
+  <text x="40" y="321" class="mono fg" font-size="10.5" font-weight="700">V4.1 med</text>
+  <rect x="116" y="310" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="310" width="157.5" height="14" rx="3" class="bar-violet"/>
+  <text x="336" y="321" class="mono accent-violet" font-size="10.5" font-weight="700">75.0% (6/8)</text>
+
+  <text x="40" y="346" class="mono fg-sub" font-size="10.5">Flash none</text>
+  <rect x="116" y="335" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="335" width="105.0" height="14" rx="3" class="bar-red"/>
+  <text x="336" y="346" class="mono accent-red" font-size="10.5" font-weight="700">50.0% (4/8)</text>
+
+  <text x="40" y="371" class="mono fg-sub" font-size="10.5">V4.0 med</text>
+  <rect x="116" y="360" width="210" height="14" rx="3" class="bar-track"/>
+  <rect x="116" y="360" width="78.8" height="14" rx="3" class="bar-muted"/>
+  <text x="336" y="371" class="mono fg-sub" font-size="10.5">37.5% (3/8)</text>
+
+  <text x="40" y="399" class="sans fg-sub" font-size="10.5">Flash none hit 4 invalid-card turn failures across 3 trajectories.</text>
+  <text x="40" y="415" class="sans fg-sub" font-size="10.5">Live A/B confirmed plot drift; default reverted none → medium.</text>
+
+  <!-- RIGHT PANEL: v4.0 Progression + v4.2 Plot Judge -->
+  <rect x="438" y="84" width="398" height="354" rx="8" class="surface-deep" stroke-width="1"/>
+  <text x="454" y="108" class="mono fg" font-size="11" font-weight="700" letter-spacing="0.5">C. BENCHMARK V4.0 PROGRESSION (N=76, k=1)</text>
+  <text x="454" y="124" class="sans fg-muted" font-size="10.5">DeepSeek V4.1 Flash (medium) · Auto Score vs External Judge</text>
+
+  <!-- Mini legend -->
+  <rect x="454" y="133" width="8" height="8" rx="2" class="bar-violet"/>
+  <text x="467" y="140.5" class="mono fg-sub" font-size="9.5">Overall Auto</text>
+  <rect x="556" y="133" width="8" height="8" rx="2" class="bar-blue"/>
+  <text x="569" y="140.5" class="mono fg-sub" font-size="9.5">Judge Audit</text>
+
+  <!-- 3 Builds (scale 0..100, max_w=220, x=538..758, val at 766) -->
+  <text x="454" y="165" class="mono fg-sub" font-size="10.5">Build 1</text>
+  <text x="454" y="177" class="mono fg-muted" font-size="9">Dec 20 · 3/6</text>
+  <rect x="538" y="153" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="153" width="171.2" height="10" rx="2.5" class="bar-violet"/>
+  <text x="766" y="161.5" class="mono accent-violet" font-size="10">77.8%</text>
+  <rect x="538" y="166" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="166" width="191.6" height="10" rx="2.5" class="bar-blue"/>
+  <text x="766" y="174.5" class="mono accent-blue" font-size="10">87.1%</text>
+
+  <text x="454" y="201" class="mono fg-sub" font-size="10.5">Build 2</text>
+  <text x="454" y="213" class="mono fg-muted" font-size="9">Dec 20 · 4/6</text>
+  <rect x="538" y="189" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="189" width="200.9" height="10" rx="2.5" class="bar-violet"/>
+  <text x="766" y="197.5" class="mono accent-violet" font-size="10">91.3%</text>
+  <rect x="538" y="202" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="202" width="213.6" height="10" rx="2.5" class="bar-blue"/>
+  <text x="766" y="210.5" class="mono accent-blue" font-size="10">97.1%</text>
+
+  <text x="454" y="237" class="mono fg" font-size="10.5" font-weight="700">Build 3</text>
+  <text x="454" y="249" class="mono fg-muted" font-size="9">Dec 21 · 5/6</text>
+  <rect x="538" y="225" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="225" width="207.5" height="10" rx="2.5" class="bar-violet"/>
+  <text x="766" y="233.5" class="mono accent-violet" font-size="10" font-weight="700">94.3%</text>
+  <rect x="538" y="238" width="220" height="10" rx="2.5" class="bar-track"/>
+  <rect x="538" y="238" width="218.5" height="10" rx="2.5" class="bar-blue"/>
+  <text x="766" y="246.5" class="mono accent-blue" font-size="10" font-weight="700">99.3%</text>
+
+  <line x1="454" y1="262" x2="820" y2="262" class="divider-line" stroke-width="1"/>
+
+  <!-- Section D: Independent Plot Scores on 8 Trajectories (v4.2 none) -->
+  <text x="454" y="282" class="mono fg" font-size="11" font-weight="700" letter-spacing="0.5">D. V4.2 PLOT SCORES (N=8 · JUDGE: GPT-6.3-ASTRA)</text>
+  <text x="454" y="297" class="mono fg-muted" font-size="9.5">Mean 81.0/100 (84.7 on 7 observable) · Violet=Auto PASS · Red=Auto FAIL</text>
+
+  <!-- Vertical mini-bars: base y=396, max_h=84 (scale 0..100 => h = score * 0.84) -->
+  <line x1="458" y1="396" x2="816" y2="396" class="divider-line" stroke-width="1"/>
+
+  <!-- T1: 82 (fail) -->
+  <rect x="466" y="327.1" width="28" height="68.9" rx="3" class="bar-red"/>
+  <text x="480" y="322" text-anchor="middle" class="mono accent-red" font-size="10" font-weight="600">82</text>
+  <text x="480" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T1</text>
+
+  <!-- T2: 91 (pass) -->
+  <rect x="510" y="319.6" width="28" height="76.4" rx="3" class="bar-violet"/>
+  <text x="524" y="314.5" text-anchor="middle" class="mono accent-violet" font-size="10" font-weight="600">91</text>
+  <text x="524" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T2</text>
+
+  <!-- T3: 68 (fail) -->
+  <rect x="554" y="338.9" width="28" height="57.1" rx="3" class="bar-red"/>
+  <text x="568" y="333.5" text-anchor="middle" class="mono accent-red" font-size="10" font-weight="600">68</text>
+  <text x="568" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T3</text>
+
+  <!-- T4: 76 (fail) -->
+  <rect x="598" y="332.2" width="28" height="63.8" rx="3" class="bar-red"/>
+  <text x="612" y="327" text-anchor="middle" class="mono accent-red" font-size="10" font-weight="600">76</text>
+  <text x="612" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T4</text>
+
+  <!-- T5: 89 (pass) -->
+  <rect x="642" y="321.2" width="28" height="74.8" rx="3" class="bar-violet"/>
+  <text x="656" y="316" text-anchor="middle" class="mono accent-violet" font-size="10" font-weight="600">89</text>
+  <text x="656" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T5</text>
+
+  <!-- T6: 94 (pass) -->
+  <rect x="686" y="317.0" width="28" height="79.0" rx="3" class="bar-violet"/>
+  <text x="700" y="312" text-anchor="middle" class="mono accent-violet" font-size="10" font-weight="700">94</text>
+  <text x="700" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T6</text>
+
+  <!-- T7: 55 (fail) -->
+  <rect x="730" y="349.8" width="28" height="46.2" rx="3" class="bar-red"/>
+  <text x="744" y="344.5" text-anchor="middle" class="mono accent-red" font-size="10" font-weight="600">55</text>
+  <text x="744" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T7</text>
+
+  <!-- T8: 93 (pass) -->
+  <rect x="774" y="317.9" width="28" height="78.1" rx="3" class="bar-violet"/>
+  <text x="788" y="312.5" text-anchor="middle" class="mono accent-violet" font-size="10" font-weight="700">93</text>
+  <text x="788" y="411" text-anchor="middle" class="mono fg-muted" font-size="9.5">T8</text>
+
+  <text x="454" y="429" class="mono fg-muted" font-size="9.5">Personas: T1–T5 Persona A · T6 Persona C · T7 Persona D · T8 Persona B</text>
+</svg>

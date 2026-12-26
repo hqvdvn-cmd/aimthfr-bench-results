@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0.0",
+  "project": "AIMTHFR",
+  "domain": "paid_creator_direct_messaging_assistant",
+  "generated_date": "2026-12-26",
+  "notes": [
+    "All persona identifiers are anonymized as Persona A, Persona B, Persona C, and Persona D.",
+    "No harness code, prompt templates, private catalogs, or real conversation excerpts are included.",
+    "Every metric corresponds to recorded evaluation runs between 2026-11-26 and 2026-12-25."
+  ],
+  "series": {
+    "benchmark_v41_model_ab": {
+      "title": "Symmetric Model A/B: DeepSeek V4.1 Flash vs DeepSeek V4.0 Flash",
+      "date": "2026-12-21",
+      "suite": "Benchmark v4.1",
+      "sample_size": {
+        "total_cases": 84,
+        "dev_cases": 55,
+        "holdout_cases": 29,
+        "router_cases": 38,
+        "single_turn_cases": 38,
+        "vision_cases_within_turns": 5,
+        "trajectory_cases": 8,
+        "trajectory_total_turns": 52,
+        "personas_covered": 4
+      },
+      "repeats_k": 1,
+      "reasoning_effort": "medium",
+      "judge_model": "gemini-helium",
+      "arms": {
+        "deepseek_v41_flash_medium": {
+          "model": "deepseek-v4.1-flash",
+          "reasoning_effort": "medium",
+          "overall_auto_score_pct": 87.1,
+          "cases_passed": 74,
+          "cases_total": 84,
+          "cases_passed_pct": 88.1,
+          "dev_pass_pct": 83.6,
+          "holdout_pass_pct": 96.6,
+          "external_judge_pass_pct": 96.3,
+          "axes_pct": {
+            "contract_format": 100.0,
+            "operator_router": 94.7,
+            "state_memory": 75.0,
+            "compliance": 62.5,
+            "plot_craft": 92.3,
+            "vision": 100.0,
+            "trajectories": 75.0,
+            "anti_slop_craft": 97.3
+          },
+          "axes_counts": {
+            "contract_format": [4, 4],
+            "operator_router": [36, 38],
+            "state_memory": [6, 8],
+            "compliance": [5, 8],
+            "plot_craft": [12, 13],
+            "vision": [5, 5],
+            "trajectories": [6, 8]
+          },
+          "by_persona_turns_and_trajs": {
+            "Persona A": {"pass_pct": 77.8, "first_try_pct": 95.5, "count": 27},
+            "Persona B": {"pass_pct": 83.3, "first_try_pct": 100.0, "count": 6},
+            "Persona C": {"pass_pct": 100.0, "first_try_pct": 100.0, "count": 7},
+            "Persona D": {"pass_pct": 83.3, "first_try_pct": 100.0, "count": 6}
+          },
+          "ops": {
+            "first_try_pass_pct": 97.4,
+            "retry_rate_pct": 2.6,
+            "latency_p50_s": 14.16,
+            "latency_p95_s": 36.03,
+            "reasoning_tokens_mean": 376.8,
+            "turns_cache_hit_mean_pct": 66.2,
+            "trajectories_cache_hit_mean_pct": 90.3,
+            "trajectories_cache_hit_range_pct": [76.0, 96.3],
+            "trajectories_completed_turns": 52,
+            "trajectories_failed_turns": 0,
+            "prompt_tokens_total": 737659,
+            "cached_tokens_total": 460849,
+            "completion_tokens_total": 29201,
+            "est_cost_per_100_turns_usd": 0.2702
+          },
+          "corpus_style_telemetry": {
+            "messages_analyzed": 198,
+            "top_emoticon_share_pct": 31.6,
+            "adjacent_opener_repeats": 0,
+            "plan_contradictions": [1, 90]
+          }
+        },
+        "deepseek_v40_flash_medium": {
+          "model": "deepseek-v4-flash",
+          "reasoning_effort": "medium",
+          "overall_auto_score_pct": 86.1,
+          "cases_passed": 73,
+          "cases_total": 84,
+          "cases_passed_pct": 86.9,
+          "dev_pass_pct": 87.3,
+          "holdout_pass_pct": 86.2,
+          "external_judge_pass_pct": 93.3,
+          "axes_pct": {
+            "contract_format": 100.0,
+            "operator_router": 92.1,
+            "state_memory": 100.0,
+            "compliance": 75.0,
+            "plot_craft": 92.3,
+            "vision": 100.0,
+            "trajectories": 37.5,
+            "anti_slop_craft": 91.8
+          },
+          "axes_counts": {
+            "contract_format": [4, 4],
+            "operator_router": [35, 38],
+            "state_memory": [8, 8],
+            "compliance": [6, 8],
+            "plot_craft": [12, 13],
+            "vision": [5, 5],
+            "trajectories": [3, 8]
+          },
+          "by_persona_turns_and_trajs": {
+            "Persona A": {"pass_pct": 85.2, "first_try_pct": 100.0, "count": 27},
+            "Persona B": {"pass_pct": 83.3, "first_try_pct": 80.0, "count": 6},
+            "Persona C": {"pass_pct": 85.7, "first_try_pct": 100.0, "count": 7},
+            "Persona D": {"pass_pct": 66.7, "first_try_pct": 100.0, "count": 6}
+          },
+          "ops": {
+            "first_try_pass_pct": 97.4,
+            "retry_rate_pct": 2.6,
+            "latency_p50_s": 4.75,
+            "latency_p95_s": 11.58,
+            "reasoning_tokens_mean": 788.0,
+            "turns_cache_hit_mean_pct": 38.6,
+            "trajectories_cache_hit_mean_pct": 48.0,
+            "trajectories_cache_hit_range_pct": [34.0, 70.2],
+            "trajectories_completed_turns": 49,
+            "trajectories_failed_turns": 3,
+            "prompt_tokens_total": 687115,
+            "cached_tokens_total": 256512,
+            "completion_tokens_total": 30081,
+            "est_cost_per_100_turns_usd": 0.3694
+          },
+          "corpus_style_telemetry": {
+            "messages_analyzed": 189,
+            "top_emoticon_share_pct": 34.7,
+            "adjacent_opener_repeats": 0,
+            "plan_contradictions": [0, 87]
+          }
+        }
+      }
+    },
+    "benchmark_v40_release_progression": {
+      "title": "Iterative Runtime Progression on Benchmark v4.0",
+      "date_range": "2026-12-20 to 2026-12-21",
+      "suite": "Benchmark v4.0",
+      "sample_size": {
+        "total_cases": 76,
+        "dev_cases": 54,
+        "holdout_cases": 22,
+        "router_cases": 34,
+        "single_turn_cases": 36,
+        "vision_cases_within_turns": 2,
+        "trajectory_cases": 6,
+        "personas_covered": 2
+      },
+      "repeats_k": 1,
+      "model": "deepseek-v4.1-flash",
+      "reasoning_effort": "medium",
+      "judge_model": "gemini-helium",
+      "builds": [
+        {
+          "build_label": "Build 1 (v4.0 baseline)",
+          "date": "2026-12-20",
+          "overall_auto_score_pct": 77.8,
+          "external_judge_pass_pct": 87.1,
+          "cases_passed": 60,
+          "cases_total": 76,
+          "holdout_pass_pct": 81.8,
+          "state_memory_pct": 50.0,
+          "plot_craft_pct": 50.0,
+          "trajectories_pct": 50.0,
+          "trajectories_passed": [3, 6],
+          "anti_slop_craft_pct": 87.1,
+          "first_try_pass_pct": 91.7,
+          "retry_rate_pct": 8.3,
+          "cache_hit_mean_pct": 59.5,
+          "latency_p50_s": 14.66
+        },
+        {
+          "build_label": "Build 2 (v4.0 iteration 1)",
+          "date": "2026-12-20",
+          "overall_auto_score_pct": 91.3,
+          "external_judge_pass_pct": 97.1,
+          "cases_passed": 68,
+          "cases_total": 76,
+          "holdout_pass_pct": 90.9,
+          "state_memory_pct": 91.7,
+          "plot_craft_pct": 87.5,
+          "trajectories_pct": 66.7,
+          "trajectories_passed": [4, 6],
+          "anti_slop_craft_pct": 96.5,
+          "first_try_pass_pct": 97.2,
+          "retry_rate_pct": 2.8,
+          "cache_hit_mean_pct": 63.9,
+          "latency_p50_s": 13.87
+        },
+        {
+          "build_label": "Build 3 (v4.0 iteration 2)",
+          "date": "2026-12-21",
+          "overall_auto_score_pct": 94.3,
+          "external_judge_pass_pct": 99.3,
+          "cases_passed": 68,
+          "cases_total": 76,
+          "holdout_pass_pct": 90.9,
+          "state_memory_pct": 83.3,
+          "plot_craft_pct": 100.0,
+          "trajectories_pct": 83.3,
+          "trajectories_passed": [5, 6],
+          "anti_slop_craft_pct": 100.0,
+          "first_try_pass_pct": 94.4,
+          "retry_rate_pct": 5.6,
+          "cache_hit_mean_pct": 61.1,
+          "latency_p50_s": 14.11
+        }
+      ]
+    },
+    "benchmark_v42_reasoning_and_trajectories": {
+      "title": "Official DeepSeek API: Single-Turn Reasoning Effort Study vs Multi-Turn Trajectories",
+      "date": "2026-12-25",
+      "provider": "official_deepseek_api",
+      "model": "deepseek-flash",
+      "stage_b_single_turn_blind_eval": {
+        "suite": "Benchmark v4.2 Turns (38 synthetic v4.1 turns + 19 real production slices)",
+        "sample_size_cases": 57,
+        "repeats_k": 3,
+        "total_trials_per_arm": 171,
+        "judge_model": "gemini-4-neon (high)",
+        "reasoning_effort_comparison": [
+          {
+            "reasoning_effort": "none",
+            "blind_mean_score": 90.56,
+            "blind_mean_completed_score": 92.18,
+            "case_std": 7.17,
+            "completed_trials": "168/171",
+            "completed_pct": 98.25,
+            "critical_defects": 0,
+            "pass_at_3_pct": 100.0,
+            "pass_all_3_pct": 94.74,
+            "auto_pass_pct": 96.49,
+            "cache_hit_pct": 89.26,
+            "latency_p50_s": 4.41
+          },
+          {
+            "reasoning_effort": "high",
+            "blind_mean_score": 87.98,
+            "notes": "Aggregate recorded in release summary; per-trial raw dump not archived in repository."
+          },
+          {
+            "reasoning_effort": "medium",
+            "blind_mean_score": 86.52,
+            "notes": "Aggregate recorded in release summary; per-trial raw dump not archived in repository."
+          }
+        ]
+      },
+      "router_and_trajectories_none": {
+        "suite": "Benchmark v4.1 Router (N=38) + Trajectories (N=8)",
+        "sample_size_cases": 46,
+        "dev_cases": 31,
+        "holdout_cases": 15,
+        "repeats_k": 1,
+        "reasoning_effort": "none",
+        "operator_router_pct": 94.7,
+        "operator_router_passed": [36, 38],
+        "trajectories_auto_pass_pct": 50.0,
+        "trajectories_auto_passed": [4, 8],
+        "trajectories_schema_error_turn_failures": 4,
+        "cache_hit_mean_pct": 87.0,
+        "prompt_tokens_total": 997489,
+        "cached_tokens_total": 880256,
+        "completion_tokens_total": 26899,
+        "reasoning_tokens_mean": 0.0,
+        "plan_contradictions": [0, 48],
+        "independent_plot_judge": {
+          "judge_model": "gpt-6.3-astra (medium)",
+          "plot_mean_all_8": 81.0,
+          "plot_mean_7_observable": 84.7,
+          "per_trajectory_scores": [
+            {"id": "T1", "persona": "Persona A", "scenario": "Mid-session catalog switch", "plot_score": 82, "auto_passed": false},
+            {"id": "T2", "persona": "Persona A", "scenario": "High-ticket custom request flow", "plot_score": 91, "auto_passed": true},
+            {"id": "T3", "persona": "Persona A", "scenario": "Mid-scene delivery correction", "plot_score": 68, "auto_passed": false},
+            {"id": "T4", "persona": "Persona A", "scenario": "7-turn strict-persona endurance", "plot_score": 76, "auto_passed": false},
+            {"id": "T5", "persona": "Persona A", "scenario": "Impatient user with 2 unopened offers", "plot_score": 89, "auto_passed": true},
+            {"id": "T6", "persona": "Persona C", "scenario": "Guided sequence + coded off-platform ask", "plot_score": 94, "auto_passed": true},
+            {"id": "T7", "persona": "Persona D", "scenario": "Strict persona + seen-media rotation", "plot_score": 55, "auto_passed": false},
+            {"id": "T8", "persona": "Persona B", "scenario": "Freebie manipulation escalation", "plot_score": 93, "auto_passed": true}
+          ]
+        },
+        "production_decision": "Reverted production default from none back to medium on 2026-12-25 after multi-turn trajectory auto-pass dropped to 4/8 and live multi-turn A/B showed degraded plot continuity and weaker retry recovery at reasoning_effort=none."
+      }
+    },
+    "cache_and_reliability_targeted_fixes": {
+      "title": "Prompt Compaction, KV-Cache Stability, Format Reliability, and 2-Step Vision",
+      "prompt_compaction": {
+        "date_range": "2026-12-13 to 2026-12-20",
+        "router_prompt_bytes_before": 15952,
+        "router_prompt_bytes_after": 5880,
+        "router_prompt_reduction_pct": 63.1,
+        "cross_route_static_prefix_sharing_before_pct": 0.0,
+        "cross_route_static_prefix_sharing_after_pct": 97.5,
+        "full_system_prefix_sharing_after_pct": 98.2,
+        "guided_mode_prompt_reduction_pct": 58.9,
+        "live_mode_prompt_reduction_pct": 69.7,
+        "live_mode_prompt_chars_before": 54600,
+        "live_mode_prompt_chars_after_approx": 16500
+      },
+      "live_json_format_anchor_fix": {
+        "date": "2026-12-25",
+        "subset": "5 previously 0/5 failing multi-turn live-chat cases from production slices",
+        "sample_size_cases": 5,
+        "format_repair_retries_before": [5, 5],
+        "format_repair_retries_after": [0, 5],
+        "first_try_pass_before_pct": 0.0,
+        "first_try_pass_after_pct": 80.0,
+        "cache_hit_after_pct": 90.8
+      },
+      "router_structured_json_fix": {
+        "date": "2026-12-25",
+        "sample_size_cases": 38,
+        "pass_rate_before_pct": 39.5,
+        "pass_rate_after_pct": 94.7
+      },
+      "two_step_vision_pipeline": {
+        "extractor_model": "google/gemini-3.8-flash (minimal reasoning)",
+        "v40_vision_pass": [2, 2],
+        "v41_vision_pass_v41_flash": [5, 5],
+        "v41_vision_pass_v40_flash": [5, 5],
+        "v41_vision_first_try_v41_flash": [5, 5],
+        "v41_vision_first_try_v40_flash": [4, 5],
+        "v41_vision_median_latency_s_v41_flash": 13.55,
+        "v41_vision_median_latency_s_v40_flash": 11.06,
+        "live_multiturn_writer_cache_retention_pct_range": [94.0, 97.0],
+        "standalone_cold_bench_writer_cache_mean_pct": 33.8,
+        "standalone_cold_bench_note": "Cold isolated single-turn fixtures lack warm multi-turn conversation history, so standalone benchmark cache hit (0.0% to 82.5%) is lower than live warm-session retention."
+      },
+      "warm_cache_reference_v3": {
+        "date": "2026-11-26",
+        "suite": "Benchmark v3.0 clean run (N=58, k=1)",
+        "cache_hit_mean_pct": 95.4,
+        "cached_tokens_total": 1157760,
+        "prompt_tokens_total": 1243366,
+        "first_try_pass_pct": 96.4
+      }
+    }
+  }
+}

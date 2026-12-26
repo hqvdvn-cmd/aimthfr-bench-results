@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="720" viewBox="0 0 860 720" role="img" aria-labelledby="title desc">
+<title id="title">DeepSeek V4.1 Flash versus V4.0 Flash</title><desc id="desc">Paired benchmark comparison and cost versus multi-turn reliability tradeoff on Benchmark v4.1, N=84.</desc>
+<style>
+:root { color-scheme: dark; --bg:#0b1220; --panel:#111b2e; --grid:#30415c; --ink:#f7fbff; --muted:#a9bad1; --axis:#8295af; --slate:#71849e; --blue:#6ea8fe; --cyan:#36d7d4; --green:#41d695; --amber:#f6bd60; --rose:#ff7f8a; --purple:#ad8cff; }
+svg { background:var(--bg); font-family:Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; }
+.panel { fill:var(--panel); stroke:#243552; stroke-width:1; }
+text { fill:var(--ink); font-size:12px; font-variant-numeric:tabular-nums; }
+.title { font-size:22px; font-weight:700; letter-spacing:-.02em; }
+.subtitle { fill:var(--muted); font-size:12px; }
+.section { font-size:13px; font-weight:700; }
+.muted { fill:var(--muted); } .small { font-size:10px; } .axis { fill:var(--axis); font-size:10px; }
+.value { font-size:11px; font-weight:700; } .label { font-size:10px; } .note { font-size:11px; }
+.grid { stroke:var(--grid); stroke-width:1; stroke-dasharray:4 5; }
+.axis-line { stroke:var(--axis); stroke-width:1; } .target { stroke:var(--amber); stroke-width:2; stroke-dasharray:6 5; }
+.legend-dot { stroke:var(--bg); stroke-width:1; }
+@media (prefers-color-scheme: light) { :root { color-scheme:light; --bg:#ffffff; --panel:#f5f8fc; --grid:#d7e0ec; --ink:#122033; --muted:#53657d; --axis:#6c7d92; --slate:#6d7f97; --blue:#3e78d0; --cyan:#0a9ea1; --green:#168c62; --amber:#b36b00; --rose:#c44252; --purple:#7655c8; } .panel { stroke:#dbe4ef; } .legend-dot { stroke:var(--panel); } }
+</style>
+<text x="42.00" y="38.00" class="title" text-anchor="start">DeepSeek Flash head-to-head · Benchmark v4.1</text>
+<text x="42.00" y="61.00" class="subtitle" text-anchor="start">Medium reasoning · N=84 · paired pass rates with cost and long-chat reliability</text>
+<rect x="42.00" y="92.00" width="490.00" height="354.00" rx="4" fill="var(--panel)" class=""/>
+<text x="60.00" y="118.00" class="section" text-anchor="start">Paired benchmark axes</text>
+<rect x="312.00" y="106.00" width="12.00" height="12.00" rx="4" fill="var(--green)" class=""/>
+<text x="330.00" y="116.00" class="small" text-anchor="start">V4.1 Flash (med)</text>
+<rect x="437.00" y="106.00" width="12.00" height="12.00" rx="4" fill="var(--slate)" class=""/>
+<text x="455.00" y="116.00" class="small" text-anchor="start">V4.0 Flash (med)</text>
+<line x1="190.00" y1="132.00" x2="190.00" y2="420.00" class="grid"/>
+<text x="190.00" y="433.00" class="axis" text-anchor="middle">0%</text>
+<line x1="267.00" y1="132.00" x2="267.00" y2="420.00" class="grid"/>
+<text x="267.00" y="433.00" class="axis" text-anchor="middle">25%</text>
+<line x1="344.00" y1="132.00" x2="344.00" y2="420.00" class="grid"/>
+<text x="344.00" y="433.00" class="axis" text-anchor="middle">50%</text>
+<line x1="421.00" y1="132.00" x2="421.00" y2="420.00" class="grid"/>
+<text x="421.00" y="433.00" class="axis" text-anchor="middle">75%</text>
+<line x1="498.00" y1="132.00" x2="498.00" y2="420.00" class="grid"/>
+<text x="498.00" y="433.00" class="axis" text-anchor="middle">100%</text>
+<text x="60.00" y="159.00" class="label" text-anchor="start">Overall Auto Score</text>
+<rect x="190.00" y="145.00" width="268.27" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="162.00" width="265.19" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="465.27" y="156.00" class="value" text-anchor="start">87.1%</text>
+<text x="462.19" y="173.00" class="value" text-anchor="start">86.1%</text>
+<text x="60.00" y="202.00" class="label" text-anchor="start">Unseen Holdout (N=29)</text>
+<rect x="190.00" y="188.00" width="297.53" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="205.00" width="265.50" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="494.53" y="199.00" class="value" text-anchor="start">96.6%</text>
+<text x="462.50" y="216.00" class="value" text-anchor="start">86.2%</text>
+<text x="60.00" y="245.00" class="label" text-anchor="start">Long Multi-Turn Chats (N=8)</text>
+<rect x="190.00" y="231.00" width="231.00" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="248.00" width="115.50" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="428.00" y="242.00" class="value" text-anchor="start">75.0%</text>
+<text x="312.50" y="259.00" class="value" text-anchor="start">37.5%</text>
+<text x="60.00" y="288.00" class="label" text-anchor="start">Anti-Slop Craft</text>
+<rect x="190.00" y="274.00" width="299.68" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="291.00" width="282.74" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="496.68" y="285.00" class="value" text-anchor="start">97.3%</text>
+<text x="479.74" y="302.00" class="value" text-anchor="start">91.8%</text>
+<text x="60.00" y="331.00" class="label" text-anchor="start">Operator Router (N=38)</text>
+<rect x="190.00" y="317.00" width="291.68" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="334.00" width="283.67" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="488.68" y="328.00" class="value" text-anchor="start">94.7%</text>
+<text x="480.67" y="345.00" class="value" text-anchor="start">92.1%</text>
+<text x="60.00" y="374.00" class="label" text-anchor="start">Trajectory KV-Cache</text>
+<rect x="190.00" y="360.00" width="278.12" height="13.00" rx="4" fill="var(--green)" class=""/>
+<rect x="190.00" y="377.00" width="147.84" height="13.00" rx="4" fill="var(--slate)" class=""/>
+<text x="475.12" y="371.00" class="value" text-anchor="start">90.3%</text>
+<text x="344.84" y="388.00" class="value" text-anchor="start">48.0%</text>
+<text x="60.00" y="464.00" class="note" text-anchor="start">Each row uses the exact verified axis percentage.</text>
+<rect x="548.00" y="92.00" width="270.00" height="354.00" rx="4" fill="var(--panel)" class=""/>
+<text x="566.00" y="118.00" class="section" text-anchor="start">Cost vs long-chat reliability</text>
+<text x="566.00" y="138.00" class="small" text-anchor="start">Higher + cheaper is better ↗</text>
+<line x1="585.00" y1="376.00" x2="783.00" y2="376.00" class="grid"/>
+<text x="577.00" y="380.00" class="axis" text-anchor="end">0%</text>
+<line x1="585.00" y1="326.00" x2="783.00" y2="326.00" class="grid"/>
+<text x="577.00" y="330.00" class="axis" text-anchor="end">25%</text>
+<line x1="585.00" y1="276.00" x2="783.00" y2="276.00" class="grid"/>
+<text x="577.00" y="280.00" class="axis" text-anchor="end">50%</text>
+<line x1="585.00" y1="226.00" x2="783.00" y2="226.00" class="grid"/>
+<text x="577.00" y="230.00" class="axis" text-anchor="end">75%</text>
+<line x1="585.00" y1="176.00" x2="783.00" y2="176.00" class="grid"/>
+<text x="577.00" y="180.00" class="axis" text-anchor="end">100%</text>
+<line x1="585.00" y1="176.00" x2="585.00" y2="376.00" class="grid"/>
+<text x="585.00" y="394.00" class="axis" text-anchor="middle">$0.20</text>
+<line x1="684.00" y1="176.00" x2="684.00" y2="376.00" class="grid"/>
+<text x="684.00" y="394.00" class="axis" text-anchor="middle">$0.30</text>
+<line x1="783.00" y1="176.00" x2="783.00" y2="376.00" class="grid"/>
+<text x="783.00" y="394.00" class="axis" text-anchor="middle">$0.40</text>
+<line x1="585.00" y1="376.00" x2="783.00" y2="376.00" class="axis-line"/>
+<line x1="585.00" y1="176.00" x2="585.00" y2="376.00" class="axis-line"/>
+<text x="684.00" y="414.00" class="small" text-anchor="middle">Cost / 100 turns</text>
+<text x="783.00" y="434.00" class="small" text-anchor="end">Cheaper ←</text>
+<text x="551.00" y="166.00" class="small" text-anchor="start">Reliability</text>
+<circle cx="654.50" cy="226.00" r="8" fill="var(--green)" stroke="var(--ink)" stroke-width="2"/><circle cx="752.71" cy="301.00" r="7" fill="var(--slate)" stroke="var(--ink)" stroke-width="2"/>
+<text x="666.50" y="216.00" class="value" text-anchor="start">V4.1 Flash (med)</text>
+<text x="666.50" y="232.00" class="small" text-anchor="start">$0.2702 · 75.0% · 0/52 fail</text>
+<text x="742.71" y="325.00" class="value" text-anchor="end">V4.0 Flash (med)</text>
+<text x="742.71" y="340.00" class="small" text-anchor="end">$0.3694 · 37.5% · 3/52 fail</text>
+<text x="42.00" y="493.00" class="section" text-anchor="start">Single-turn median latency</text>
+<text x="42.00" y="511.00" class="small" text-anchor="start">Real proportional bars · lower is faster</text>
+<text x="42.00" y="549.00" class="label" text-anchor="start">V4.0 Flash</text>
+<rect x="210.00" y="536.00" width="164.37" height="16.00" rx="4" fill="var(--slate)" class=""/>
+<text x="382.37" y="549.00" class="value" text-anchor="start">4.75s</text>
+<text x="42.00" y="588.00" class="label" text-anchor="start">V4.1 Flash</text>
+<rect x="210.00" y="575.00" width="490.00" height="16.00" rx="4" fill="var(--green)" class=""/>
+<text x="708.00" y="588.00" class="value" text-anchor="start">14.16s</text>
+<text x="42.00" y="625.00" class="note" text-anchor="start">V4.0 is about 3.0× faster at p50; V4.1 trades latency for long-chat stability.</text>
+<text x="42.00" y="649.00" class="small" text-anchor="start">Cost points and latency bars use the recorded per-100-turn and p50 values.</text>
+</svg>

@@ -1,6 +1,6 @@
-# AIMTHFR benchmark results
+﻿# AIMTHFR benchmark results
 
-[Русская версия](./README.ru.md) · [Machine-readable metrics](./metrics.public.json)
+[Р СѓСЃСЃРєР°СЏ РІРµСЂСЃРёСЏ](./README.ru.md) В· [Machine-readable metrics](./metrics.public.json)
 
 AIMTHFR is an AI assistant for paid-creator direct messaging, evaluated with anonymized benchmark runs. This repository publishes metrics only, with no harness code, prompt templates, private catalogs, or conversation excerpts.
 
@@ -10,21 +10,27 @@ AIMTHFR is an AI assistant for paid-creator direct messaging, evaluated with ano
 
 ## Quality across releases
 
-![Quality grew from 77.8% to 94.3% across three releases](./charts/01-progress.svg)
+![Quality grew from 77.8% to 94.3% across three releases](./charts/01-release-progression.svg)
 
 The same Benchmark v4.0 suite moved upward on automated score, external judging, natural writing, and long-chat completion. Build 3 reached **94.3%** automated score, **99.3%** external-judge pass, **100.0%** natural-writing score, and **5/6** multi-turn trajectories.
 
-## Reliability fixes
+## Model head-to-head
 
-![Hardening cut retries to zero and kept cache above 90%](./charts/02-reliability-fixes.svg)
+![DeepSeek V4.1 Flash versus V4.0 Flash on quality, reliability, cost, and latency](./charts/02-model-head-to-head.svg)
 
-Three targeted fixes made the failure modes visible. Format retries disappeared on the five hard live cases, router accuracy reached **94.7%**, and the live prompt shrank by **69.7%** while recorded cache references stayed between **90.8% and 95.4%**.
+V4.1 Flash leads on holdout quality, long-chat reliability, anti-slop craft, router accuracy, cache retention, and estimated cost. V4.0 Flash remains faster for a single turn.
 
-## Model choice
+## Reasoning paradox
 
-![Why production runs DeepSeek V4.1 Flash medium](./charts/03-model-choice.svg)
+![Single-turn reasoning score versus multi-turn stability](./charts/03-reasoning-paradox.svg)
 
-V4.1 Flash is the production choice because it completes more long chats, costs less per 100 turns, and retains more trajectory context. V4.0 Flash is faster for a single turn, so the tradeoff remains explicit below.
+The single-turn blind judge favored `reasoning=none` at **90.6**, while the multi-turn trajectory check favored V4.1 medium at **75.0% (6/8)**. Production reverted `none в†’ medium` after the long-chat stability check.
+
+## Hardening and cache
+
+![Before and after hardening plus KV-cache target](./charts/04-hardening-and-cache.svg)
+
+Format retries fell from **5/5 to 0/5**, router JSON pass rate rose from **39.5% to 94.7%**, and the live prompt became **69.7%** smaller. The chart keeps the **90%** cache target visible across runs.
 
 <details>
 <summary>Detailed Benchmark v4.1 model comparison</summary>
@@ -46,9 +52,9 @@ Both arms ran on 2026-12-21 with `reasoning_effort=medium`, `k=1`, and the same 
 | Anti-slop craft | **97.3%** | 91.8% | External judge |
 | External judge pass | **96.3%** | 93.3% | |
 | First-try / retry (`N=38`) | 97.4% / 2.6% | 97.4% / 2.6% | Tied |
-| Single-turn latency p50 / p95 | 14.16 s / 36.03 s | **4.75 s / 11.58 s** | V4.0 is about 3× faster at p50 |
+| Single-turn latency p50 / p95 | 14.16 s / 36.03 s | **4.75 s / 11.58 s** | V4.0 is about 3Г— faster at p50 |
 | Mean reasoning tokens / turn | 376.8 | 788.0 | |
-| Cache hit, turns / trajectories | **66.2% / 90.3%** | 38.6% / 48.0% | Trajectory ranges 76.0–96.3% versus 34.0–70.2% |
+| Cache hit, turns / trajectories | **66.2% / 90.3%** | 38.6% / 48.0% | Trajectory ranges 76.0вЂ“96.3% versus 34.0вЂ“70.2% |
 | Estimated cost per 100 turns | **$0.2702** | $0.3694 | V4.1 is 26.9% lower |
 
 Persona breakdown for the 46 non-routing cases:
@@ -99,15 +105,15 @@ On the 38-case router plus 8 trajectories at `reasoning_effort=none`, router acc
 
 | Engineering area | Before | After | Scope |
 |---|---:|---:|---|
-| Live prompt size | 54.6k characters | ~16.5k characters (**−69.7%**) | 2026-12-13 to 2026-12-20 |
-| Guided prompt size | ~80.2k characters | **−58.9%** | Phase-isolated static rules |
-| Router prompt size | 15,952 bytes | 5,880 bytes (**−63.1%**) | 2026-12-13 |
+| Live prompt size | 54.6k characters | ~16.5k characters (**в€’69.7%**) | 2026-12-13 to 2026-12-20 |
+| Guided prompt size | ~80.2k characters | **в€’58.9%** | Phase-isolated static rules |
+| Router prompt size | 15,952 bytes | 5,880 bytes (**в€’63.1%**) | 2026-12-13 |
 | Cross-route static prefix sharing | 0.0% | **97.5%** (98.2% full system) | Static rules before route-specific tail |
 | Operator router in official JSON mode | 39.5% | **94.7% (36/38)** | 2026-12-25 |
-| Format-repair retries on 5 hard live cases | **5/5** | **0/5** | First-try pass 0% → 80%, cache 90.8% |
-| Two-step vision pipeline | — | **5/5 (100%)** on v4.1, **2/2** on v4.0 | Extractor used minimal reasoning; first-try 5/5 versus 4/5 |
+| Format-repair retries on 5 hard live cases | **5/5** | **0/5** | First-try pass 0% в†’ 80%, cache 90.8% |
+| Two-step vision pipeline | вЂ” | **5/5 (100%)** on v4.1, **2/2** on v4.0 | Extractor used minimal reasoning; first-try 5/5 versus 4/5 |
 
-Warm cache references were 95.4% on the Benchmark v3.0 clean run (`N=58`), 90.3% on V4.1 trajectories, 89.26% on the 171-trial Stage B study, and 87.0% on the router plus trajectories run. Live multi-turn writer retention in the two-step vision flow was about 94–97%. Cold isolated v4.1 vision cases (`N=5`) averaged 33.8% writer cache hit, with a 0.0–82.5% range.
+Warm cache references were 95.4% on the Benchmark v3.0 clean run (`N=58`), 90.3% on V4.1 trajectories, 89.26% on the 171-trial Stage B study, and 87.0% on the router plus trajectories run. Live multi-turn writer retention in the two-step vision flow was about 94вЂ“97%. Cold isolated v4.1 vision cases (`N=5`) averaged 33.8% writer cache hit, with a 0.0вЂ“82.5% range.
 
 </details>
 
@@ -120,4 +126,4 @@ The v4.0 and v4.1 A/B runs used a third-party OpenAI-compatible gateway. The v4.
 
 Persona A supplied 27 of 46 non-routing v4.1 cases and all 19 anonymized production slices in v4.2. Open cases included two routing misses in the `36/38` run, one offer-timing case, and multi-line formatting failures in one Persona D trajectory. Automated judges helped expose style and continuity regressions, but the final reasoning-mode decision also used live multi-turn operator review.
 
-</details>
+</details>\n

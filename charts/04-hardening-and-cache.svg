@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="730" viewBox="0 0 860 730" role="img" aria-labelledby="title desc">
+<title id="title">Hardening and KV-cache benchmark</title><desc id="desc">Before and after reliability bars plus cache hit rates with a 90 percent target.</desc>
+<style>
+:root { color-scheme: dark; --bg:#0b1220; --panel:#111b2e; --grid:#30415c; --ink:#f7fbff; --muted:#a9bad1; --axis:#8295af; --slate:#71849e; --blue:#6ea8fe; --cyan:#36d7d4; --green:#41d695; --amber:#f6bd60; --rose:#ff7f8a; --purple:#ad8cff; }
+svg { background:var(--bg); font-family:Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; }
+.panel { fill:var(--panel); stroke:#243552; stroke-width:1; }
+text { fill:var(--ink); font-size:12px; font-variant-numeric:tabular-nums; }
+.title { font-size:22px; font-weight:700; letter-spacing:-.02em; }
+.subtitle { fill:var(--muted); font-size:12px; }
+.section { font-size:13px; font-weight:700; }
+.muted { fill:var(--muted); } .small { font-size:10px; } .axis { fill:var(--axis); font-size:10px; }
+.value { font-size:11px; font-weight:700; } .label { font-size:10px; } .note { font-size:11px; }
+.grid { stroke:var(--grid); stroke-width:1; stroke-dasharray:4 5; }
+.axis-line { stroke:var(--axis); stroke-width:1; } .target { stroke:var(--amber); stroke-width:2; stroke-dasharray:6 5; }
+.legend-dot { stroke:var(--bg); stroke-width:1; }
+@media (prefers-color-scheme: light) { :root { color-scheme:light; --bg:#ffffff; --panel:#f5f8fc; --grid:#d7e0ec; --ink:#122033; --muted:#53657d; --axis:#6c7d92; --slate:#6d7f97; --blue:#3e78d0; --cyan:#0a9ea1; --green:#168c62; --amber:#b36b00; --rose:#c44252; --purple:#7655c8; } .panel { stroke:#dbe4ef; } .legend-dot { stroke:var(--panel); } }
+</style>
+<text x="42.00" y="38.00" class="title" text-anchor="start">Hardening and cache stability</text>
+<text x="42.00" y="61.00" class="subtitle" text-anchor="start">Targeted fixes rendered as before → after geometry · exact recorded rates</text>
+<rect x="42.00" y="92.00" width="776.00" height="330.00" rx="4" fill="var(--panel)" class=""/>
+<text x="60.00" y="118.00" class="section" text-anchor="start">Before → after reliability</text>
+<rect x="582.00" y="106.00" width="12.00" height="12.00" rx="4" fill="var(--rose)" class=""/>
+<text x="600.00" y="116.00" class="small" text-anchor="start">Before</text>
+<rect x="662.00" y="106.00" width="12.00" height="12.00" rx="4" fill="var(--green)" class=""/>
+<text x="680.00" y="116.00" class="small" text-anchor="start">After</text>
+<line x1="88.00" y1="340.00" x2="768.00" y2="340.00" class="grid"/>
+<text x="80.00" y="344.00" class="axis" text-anchor="end">0%</text>
+<line x1="88.00" y1="292.50" x2="768.00" y2="292.50" class="grid"/>
+<text x="80.00" y="296.50" class="axis" text-anchor="end">25%</text>
+<line x1="88.00" y1="245.00" x2="768.00" y2="245.00" class="grid"/>
+<text x="80.00" y="249.00" class="axis" text-anchor="end">50%</text>
+<line x1="88.00" y1="197.50" x2="768.00" y2="197.50" class="grid"/>
+<text x="80.00" y="201.50" class="axis" text-anchor="end">75%</text>
+<line x1="88.00" y1="150.00" x2="768.00" y2="150.00" class="grid"/>
+<text x="80.00" y="154.00" class="axis" text-anchor="end">100%</text>
+<rect x="131.00" y="150.00" width="30.00" height="190.00" rx="4" fill="var(--rose)" class=""/>
+<rect x="185.00" y="340.00" width="30.00" height="0.00" rx="4" fill="var(--green)" class=""/>
+<text x="146.00" y="147.00" class="value" text-anchor="middle">5/5</text>
+<text x="200.00" y="331.00" class="value" text-anchor="middle">0/5</text>
+<path d="M 165.0 245.0 Q 173.0 138 181.0 245.0" fill="none" class="axis-line" marker-end="url(#delta-arrow)"/>
+<text x="173.00" y="362.00" class="label" text-anchor="middle">Format Retries</text>
+<text x="173.00" y="375.00" class="label" text-anchor="middle">(N=5)</text>
+<text x="173.00" y="396.00" class="small" text-anchor="middle">−100 pp</text>
+<rect x="301.00" y="340.00" width="30.00" height="0.00" rx="4" fill="var(--rose)" class=""/>
+<rect x="355.00" y="188.00" width="30.00" height="152.00" rx="4" fill="var(--green)" class=""/>
+<text x="316.00" y="331.00" class="value" text-anchor="middle">0%</text>
+<text x="370.00" y="179.00" class="value" text-anchor="middle">80%</text>
+<path d="M 335.0 245.0 Q 343.0 138 351.0 245.0" fill="none" class="axis-line" marker-end="url(#delta-arrow)"/>
+<text x="343.00" y="362.00" class="label" text-anchor="middle">First-Try Pass</text>
+<text x="343.00" y="375.00" class="label" text-anchor="middle">(N=5)</text>
+<text x="343.00" y="396.00" class="small" text-anchor="middle">+80 pp</text>
+<rect x="471.00" y="264.95" width="30.00" height="75.05" rx="4" fill="var(--rose)" class=""/>
+<rect x="525.00" y="160.07" width="30.00" height="179.93" rx="4" fill="var(--green)" class=""/>
+<text x="486.00" y="255.95" class="value" text-anchor="middle">39.5%</text>
+<text x="540.00" y="151.07" class="value" text-anchor="middle">94.7%</text>
+<path d="M 505.0 245.0 Q 513.0 138 521.0 245.0" fill="none" class="axis-line" marker-end="url(#delta-arrow)"/>
+<text x="513.00" y="362.00" class="label" text-anchor="middle">Router JSON Pass</text>
+<text x="513.00" y="375.00" class="label" text-anchor="middle">(N=38)</text>
+<text x="513.00" y="396.00" class="small" text-anchor="middle">+55.2 pp</text>
+<rect x="641.00" y="150.00" width="30.00" height="190.00" rx="4" fill="var(--rose)" class=""/>
+<rect x="695.00" y="282.43" width="30.00" height="57.57" rx="4" fill="var(--green)" class=""/>
+<text x="656.00" y="147.00" class="value" text-anchor="middle">54.6k</text>
+<text x="710.00" y="273.43" class="value" text-anchor="middle">~16.5k</text>
+<path d="M 675.0 245.0 Q 683.0 138 691.0 245.0" fill="none" class="axis-line" marker-end="url(#delta-arrow)"/>
+<text x="683.00" y="362.00" class="label" text-anchor="middle">Live Prompt Size</text>
+<text x="683.00" y="375.00" class="label" text-anchor="middle">(rel.)</text>
+<text x="683.00" y="396.00" class="small" text-anchor="middle">−69.7%</text>
+<defs><marker id="delta-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--cyan)"/></marker></defs>
+<rect x="42.00" y="450.00" width="776.00" height="235.00" rx="4" fill="var(--panel)" class=""/>
+<text x="60.00" y="477.00" class="section" text-anchor="start">KV-cache hit rate across runs</text>
+<text x="60.00" y="497.00" class="small" text-anchor="start">Horizontal bars · target line at 90%</text>
+<line x1="700.00" y1="508.00" x2="700.00" y2="657.00" class="target"/>
+<text x="706.00" y="514.00" class="small" text-anchor="start">90% target</text>
+<text x="60.00" y="533.00" class="label" text-anchor="start">v3.0 Warm Clean (N=58)</text>
+<rect x="250.00" y="522.00" width="477.00" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="734.00" y="533.00" class="value" text-anchor="start">95.4%</text>
+<text x="60.00" y="555.00" class="label" text-anchor="start">v4.2 Live Hardening (N=5)</text>
+<rect x="250.00" y="544.00" width="454.00" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="711.00" y="555.00" class="value" text-anchor="start">90.8%</text>
+<text x="60.00" y="577.00" class="label" text-anchor="start">v4.1 Trajectories V4.1 (N=8)</text>
+<rect x="250.00" y="566.00" width="451.50" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="708.50" y="577.00" class="value" text-anchor="start">90.3%</text>
+<text x="60.00" y="599.00" class="label" text-anchor="start">v4.2 Stage B (171 trials)</text>
+<rect x="250.00" y="588.00" width="446.50" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="703.50" y="599.00" class="value" text-anchor="start">89.3%</text>
+<text x="60.00" y="621.00" class="label" text-anchor="start">v4.1 Trajectories V4.0 (N=8)</text>
+<rect x="250.00" y="610.00" width="240.00" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="497.00" y="621.00" class="value" text-anchor="start">48.0%</text>
+<text x="60.00" y="643.00" class="label" text-anchor="start">v4.1 Single Turns V4.0 (N=38)</text>
+<rect x="250.00" y="632.00" width="193.00" height="14.00" rx="4" fill="var(--purple)" class=""/>
+<text x="450.00" y="643.00" class="value" text-anchor="start">38.6%</text>
+<text x="60.00" y="677.00" class="note" text-anchor="start">Cache values remain high on warm/live paths; the V4.0 trajectory baseline is the clear outlier.</text>
+</svg>

@@ -1,0 +1,75 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-labelledby="title desc" lang="ru">
+<title id="title">Выбор модели и объём рассуждений</title>
+<desc id="desc">Flash V4.1 прошла шесть из восьми многошаговых тестов. В отдельном слепом исследовании одиночные ответы получили высшую оценку без рассуждений. Только для этого режима записана медиана времени.</desc>
+<style>
+  svg {color-scheme:dark light;--bg:#101926;--ink:#f4f8ff;--muted:#b3c2d7;--track:#27374b;--stroke:#34465e;--blue:#79b2ff;--teal:#50e0ba;--prior:#93a6c2;--tint:#133733;--gold:#ffbf69}
+  @media (prefers-color-scheme: light) {
+    svg {--bg:#ffffff;--ink:#142238;--muted:#485d76;--track:#e5edf6;--stroke:#d1dce8;--blue:#2667c7;--teal:#007763;--prior:#677d9a;--tint:#e1f6ef;--gold:#a35003}
+  }
+  text {font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="0.5" y="0.5" width="859.000" height="479.000" rx="16" fill="var(--bg)" stroke="var(--stroke)"/>
+<text x="32" y="45" font-size="28" font-weight="700" text-anchor="start" fill="var(--ink)">Выбор модели и объём рассуждений</text>
+<text x="32" y="74" font-size="16" font-weight="400" text-anchor="start" fill="var(--muted)">DeepSeek Flash   /   84 теста на модель и отдельное слепое сравнение одиночных ответов.</text>
+<line x1="32" y1="96" x2="828" y2="96" stroke="var(--stroke)" stroke-width="1"/>
+<line x1="430" y1="118" x2="430" y2="452" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">Какая модель справилась лучше?</text>
+<rect x="32" y="154" width="13.000" height="13.000" rx="3" fill="var(--teal)"/>
+<text x="53" y="165" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">V4.1 Flash</text>
+<rect x="185" y="154" width="13.000" height="13.000" rx="3" fill="var(--prior)"/>
+<text x="206" y="165" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">V4.0 Flash</text>
+<text x="32" y="203" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Доля пройденных отложенных тестов</text>
+<rect x="32" y="217" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="217" width="280.140" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="394" y="229" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">96,6%</text>
+<rect x="32" y="240" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="240" width="249.980" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="394" y="252" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">86,2%</text>
+<text x="32" y="283" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Доля пройденных многошаговых тестов</text>
+<rect x="32" y="297" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="297" width="217.500" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="394" y="309" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">75,0%</text>
+<rect x="32" y="320" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="320" width="108.750" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="394" y="332" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">37,5%</text>
+<text x="32" y="363" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Попадание в кэш многошаговых ответов</text>
+<rect x="32" y="377" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="377" width="261.870" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="394" y="389" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">90,3%</text>
+<rect x="32" y="400" width="290.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="400" width="139.200" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="394" y="412" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">48,0%</text>
+<text x="32" y="438" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">$0,27 против $0,37 на 100 ответов (оценка)</text>
+<text x="32" y="463" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Сбои ходов   ·   0/52 против 3/52</text>
+<text x="456" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">Какой режим набрал больше?</text>
+<text x="456" y="165" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Слепая оценка   /   171 испытание на режим</text>
+<line x1="494" y1="326" x2="828" y2="326" stroke="var(--stroke)" stroke-width="1"/>
+<text x="481" y="331" font-size="14" font-weight="400" text-anchor="end" fill="var(--muted)">86</text>
+<line x1="494" y1="284" x2="505" y2="284" stroke="var(--stroke)" stroke-width="1"/>
+<text x="481" y="289" font-size="14" font-weight="400" text-anchor="end" fill="var(--muted)">88</text>
+<line x1="494" y1="242" x2="828" y2="242" stroke="var(--stroke)" stroke-width="1"/>
+<text x="481" y="247" font-size="14" font-weight="400" text-anchor="end" fill="var(--muted)">90</text>
+<line x1="494" y1="200" x2="505" y2="200" stroke="var(--stroke)" stroke-width="1"/>
+<text x="481" y="205" font-size="14" font-weight="400" text-anchor="end" fill="var(--muted)">92</text>
+<line x1="549" y1="230.24" x2="549" y2="347" stroke="var(--teal)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="549" cy="230.24" r="7" fill="var(--teal)"/>
+<text x="549" y="215.24" font-size="17" font-weight="700" text-anchor="middle" fill="var(--teal)">90,56</text>
+<text x="549" y="373" font-size="16" font-weight="600" text-anchor="middle" fill="var(--ink)">none</text>
+<text x="549" y="400" font-size="16" font-weight="600" text-anchor="middle" fill="var(--muted)">4,41 с</text>
+<line x1="664" y1="315.08" x2="664" y2="347" stroke="var(--blue)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="664" cy="315.08" r="7" fill="var(--blue)"/>
+<text x="664" y="300.08" font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)">86,52</text>
+<text x="664" y="373" font-size="16" font-weight="600" text-anchor="middle" fill="var(--ink)">medium</text>
+<text x="664" y="400" font-size="16" font-weight="600" text-anchor="middle" fill="var(--muted)">—</text>
+<line x1="779" y1="284.42" x2="779" y2="347" stroke="var(--blue)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="779" cy="284.42" r="7" fill="var(--blue)"/>
+<text x="779" y="269.42" font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)">87,98</text>
+<text x="779" y="373" font-size="16" font-weight="600" text-anchor="middle" fill="var(--ink)">high</text>
+<text x="779" y="400" font-size="16" font-weight="600" text-anchor="middle" fill="var(--muted)">—</text>
+<line x1="494" y1="347" x2="828" y2="347" stroke="var(--stroke)" stroke-width="1"/>
+<text x="456" y="400" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">p50</text>
+<text x="456" y="432" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Только для «none» зафиксировано медианное время.</text>
+<text x="456" y="457" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Пройдено 4 из 8 многошаговых сценариев.</text>
+</svg>
+
+

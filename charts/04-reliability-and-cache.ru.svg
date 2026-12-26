@@ -1,0 +1,73 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="860" height="565" viewBox="0 0 860 565" role="img" aria-labelledby="title desc" lang="ru">
+<title id="title">Надёжность и экономика кэша</title>
+<desc id="desc">Точечные исправления улучшили маршрутизацию и успех с первой попытки. В полном прогоне v4.2 повторно использовано 87,9% входных токенов, ниже цели 90%.</desc>
+<style>
+  svg {color-scheme:dark light;--bg:#101926;--ink:#f4f8ff;--muted:#b3c2d7;--track:#27374b;--stroke:#34465e;--blue:#79b2ff;--teal:#50e0ba;--prior:#93a6c2;--tint:#133733;--gold:#ffbf69}
+  @media (prefers-color-scheme: light) {
+    svg {--bg:#ffffff;--ink:#142238;--muted:#485d76;--track:#e5edf6;--stroke:#d1dce8;--blue:#2667c7;--teal:#007763;--prior:#677d9a;--tint:#e1f6ef;--gold:#a35003}
+  }
+  text {font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="0.5" y="0.5" width="859.000" height="564.000" rx="16" fill="var(--bg)" stroke="var(--stroke)"/>
+<text x="32" y="45" font-size="28" font-weight="700" text-anchor="start" fill="var(--ink)">Надёжность и экономика кэша</text>
+<text x="32" y="74" font-size="16" font-weight="400" text-anchor="start" fill="var(--muted)">Два исправления 25 декабря 2026 г. и данные кэша полного прогона v4.2 на следующий день.</text>
+<line x1="32" y1="96" x2="828" y2="96" stroke="var(--stroke)" stroke-width="1"/>
+<line x1="430" y1="118" x2="430" y2="432" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">До и после исправлений</text>
+<rect x="32" y="154" width="13.000" height="13.000" rx="3" fill="var(--prior)"/>
+<text x="53" y="165" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">До</text>
+<rect x="154" y="154" width="13.000" height="13.000" rx="3" fill="var(--teal)"/>
+<text x="175" y="165" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">После</text>
+<text x="32" y="208" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Маршрутизация сообщений   /   38 тестов</text>
+<rect x="32" y="222" width="288.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="222" width="113.760" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="392" y="234" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">39,5%</text>
+<rect x="32" y="245" width="288.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="245" width="272.736" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="392" y="257" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">94,7%</text>
+<text x="32" y="298" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Прохождение с первой попытки   /   5 сложных чатов</text>
+<rect x="32" y="312" width="288.000" height="12.000" rx="3" fill="var(--track)"/>
+<text x="392" y="324" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">0,0%</text>
+<rect x="32" y="335" width="288.000" height="12.000" rx="3" fill="var(--track)"/>
+<rect x="32" y="335" width="230.400" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="392" y="347" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">80,0%</text>
+<line x1="32" y1="367" x2="396" y2="367" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="395" font-size="16" font-weight="400" text-anchor="start" fill="var(--ink)">До исправления — повтор формата во всех 5 чатах</text>
+<text x="32" y="420" font-size="16" font-weight="400" text-anchor="start" fill="var(--ink)">После исправления повторы не понадобились.</text>
+<text x="456" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">Доля попаданий в KV-кэш v4.2</text>
+<text x="456" y="165" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Доля повторно использованных входных токенов</text>
+<text x="456" y="208" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Маршрутизация · среднее</text>
+<rect x="456" y="218" width="288.000" height="14.000" rx="3" fill="var(--track)"/>
+<rect x="456" y="218" width="272.448" height="14.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="231" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">94,6%</text>
+<text x="456" y="267" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Многошаговые · среднее</text>
+<rect x="456" y="277" width="288.000" height="14.000" rx="3" fill="var(--track)"/>
+<rect x="456" y="277" width="263.520" height="14.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="290" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">91,5%</text>
+<text x="456" y="326" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Одиночные ответы · медиана</text>
+<rect x="456" y="336" width="288.000" height="14.000" rx="3" fill="var(--track)"/>
+<rect x="456" y="336" width="264.096" height="14.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="349" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">91,7%</text>
+<text x="456" y="385" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Все 103 теста</text>
+<rect x="456" y="395" width="288.000" height="14.000" rx="3" fill="var(--track)"/>
+<rect x="456" y="395" width="253.152" height="14.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="408" font-size="17" font-weight="700" text-anchor="end" fill="var(--teal)">87,9%</text>
+<line x1="715.2" y1="192" x2="715.2" y2="413" stroke="var(--gold)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="715.2" y="437" font-size="15" font-weight="700" text-anchor="middle" fill="var(--gold)">цель 90%</text>
+<line x1="32" y1="459" x2="828" y2="459" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="486" font-size="16" font-weight="700" text-anchor="start" fill="var(--ink)">Доли пройденных тестов в полном прогоне v4.2</text>
+<text x="32" y="513" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Одиночные ответы</text>
+<text x="32" y="545" font-size="24" font-weight="700" text-anchor="start" fill="var(--ink)">94,7%</text>
+<text x="196" y="545" font-size="15" font-weight="400" text-anchor="end" fill="var(--muted)">54/57</text>
+<text x="237" y="513" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Маршрутизация</text>
+<text x="237" y="545" font-size="24" font-weight="700" text-anchor="start" fill="var(--ink)">94,7%</text>
+<text x="401" y="545" font-size="15" font-weight="400" text-anchor="end" fill="var(--muted)">36/38</text>
+<text x="442" y="513" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Многошаговые</text>
+<text x="442" y="545" font-size="24" font-weight="700" text-anchor="start" fill="var(--ink)">75,0%</text>
+<text x="606" y="545" font-size="15" font-weight="400" text-anchor="end" fill="var(--muted)">6/8</text>
+<text x="647" y="513" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Реальные чаты</text>
+<text x="647" y="545" font-size="24" font-weight="700" text-anchor="start" fill="var(--ink)">100%</text>
+<text x="811" y="545" font-size="15" font-weight="400" text-anchor="end" fill="var(--muted)">19/19</text>
+</svg>
+
+

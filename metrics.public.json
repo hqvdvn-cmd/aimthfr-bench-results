@@ -1,12 +1,14 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "project": "AIMTHFR",
   "domain": "paid_creator_direct_messaging_assistant",
-  "generated_date": "2026-12-26",
+  "generated_date": "2026-12-29",
   "notes": [
     "All persona identifiers are anonymized as Persona A, Persona B, Persona C, and Persona D.",
     "No harness code, prompt templates, private catalogs, or real conversation excerpts are included.",
-    "Every metric corresponds to recorded evaluation runs between 2026-11-26 and 2026-12-26."
+    "Every metric corresponds to recorded evaluation runs between 2026-11-26 and 2026-12-29.",
+    "Benchmark v5.2 uses a 3x stability protocol (3 full passes of 258 cases = 774 case runs), reporting mean pass rate, pass^3 (passed all 3 runs), pass@3 (passed at least 1 of 3 runs), and chronic 0/3 failures.",
+    "API transport changed between v5.1 and v5.2: v4.2-v5.1 ran on the direct official DeepSeek API, while v5.2 runs (82e179e3, c66019b3, and targeted 48ea3ec5) ran through the CommandCode proxy across 12-16 parallel shards. Latency is reported separately per transport and is not mixed across providers."
   ],
   "series": {
     "benchmark_v41_model_ab": {
@@ -49,19 +51,56 @@
             "anti_slop_craft": 97.3
           },
           "axes_counts": {
-            "contract_format": [4, 4],
-            "operator_router": [36, 38],
-            "state_memory": [6, 8],
-            "compliance": [5, 8],
-            "plot_craft": [12, 13],
-            "vision": [5, 5],
-            "trajectories": [6, 8]
+            "contract_format": [
+              4,
+              4
+            ],
+            "operator_router": [
+              36,
+              38
+            ],
+            "state_memory": [
+              6,
+              8
+            ],
+            "compliance": [
+              5,
+              8
+            ],
+            "plot_craft": [
+              12,
+              13
+            ],
+            "vision": [
+              5,
+              5
+            ],
+            "trajectories": [
+              6,
+              8
+            ]
           },
           "by_persona_turns_and_trajs": {
-            "Persona A": {"pass_pct": 77.8, "first_try_pct": 95.5, "count": 27},
-            "Persona B": {"pass_pct": 83.3, "first_try_pct": 100.0, "count": 6},
-            "Persona C": {"pass_pct": 100.0, "first_try_pct": 100.0, "count": 7},
-            "Persona D": {"pass_pct": 83.3, "first_try_pct": 100.0, "count": 6}
+            "Persona A": {
+              "pass_pct": 77.8,
+              "first_try_pct": 95.5,
+              "count": 27
+            },
+            "Persona B": {
+              "pass_pct": 83.3,
+              "first_try_pct": 100.0,
+              "count": 6
+            },
+            "Persona C": {
+              "pass_pct": 100.0,
+              "first_try_pct": 100.0,
+              "count": 7
+            },
+            "Persona D": {
+              "pass_pct": 83.3,
+              "first_try_pct": 100.0,
+              "count": 6
+            }
           },
           "ops": {
             "first_try_pass_pct": 97.4,
@@ -71,7 +110,10 @@
             "reasoning_tokens_mean": 376.8,
             "turns_cache_hit_mean_pct": 66.2,
             "trajectories_cache_hit_mean_pct": 90.3,
-            "trajectories_cache_hit_range_pct": [76.0, 96.3],
+            "trajectories_cache_hit_range_pct": [
+              76.0,
+              96.3
+            ],
             "trajectories_completed_turns": 52,
             "trajectories_failed_turns": 0,
             "prompt_tokens_total": 737659,
@@ -83,7 +125,10 @@
             "messages_analyzed": 198,
             "top_emoticon_share_pct": 31.6,
             "adjacent_opener_repeats": 0,
-            "plan_contradictions": [1, 90]
+            "plan_contradictions": [
+              1,
+              90
+            ]
           }
         },
         "deepseek_v40_flash_medium": {
@@ -107,19 +152,56 @@
             "anti_slop_craft": 91.8
           },
           "axes_counts": {
-            "contract_format": [4, 4],
-            "operator_router": [35, 38],
-            "state_memory": [8, 8],
-            "compliance": [6, 8],
-            "plot_craft": [12, 13],
-            "vision": [5, 5],
-            "trajectories": [3, 8]
+            "contract_format": [
+              4,
+              4
+            ],
+            "operator_router": [
+              35,
+              38
+            ],
+            "state_memory": [
+              8,
+              8
+            ],
+            "compliance": [
+              6,
+              8
+            ],
+            "plot_craft": [
+              12,
+              13
+            ],
+            "vision": [
+              5,
+              5
+            ],
+            "trajectories": [
+              3,
+              8
+            ]
           },
           "by_persona_turns_and_trajs": {
-            "Persona A": {"pass_pct": 85.2, "first_try_pct": 100.0, "count": 27},
-            "Persona B": {"pass_pct": 83.3, "first_try_pct": 80.0, "count": 6},
-            "Persona C": {"pass_pct": 85.7, "first_try_pct": 100.0, "count": 7},
-            "Persona D": {"pass_pct": 66.7, "first_try_pct": 100.0, "count": 6}
+            "Persona A": {
+              "pass_pct": 85.2,
+              "first_try_pct": 100.0,
+              "count": 27
+            },
+            "Persona B": {
+              "pass_pct": 83.3,
+              "first_try_pct": 80.0,
+              "count": 6
+            },
+            "Persona C": {
+              "pass_pct": 85.7,
+              "first_try_pct": 100.0,
+              "count": 7
+            },
+            "Persona D": {
+              "pass_pct": 66.7,
+              "first_try_pct": 100.0,
+              "count": 6
+            }
           },
           "ops": {
             "first_try_pass_pct": 97.4,
@@ -129,7 +211,10 @@
             "reasoning_tokens_mean": 788.0,
             "turns_cache_hit_mean_pct": 38.6,
             "trajectories_cache_hit_mean_pct": 48.0,
-            "trajectories_cache_hit_range_pct": [34.0, 70.2],
+            "trajectories_cache_hit_range_pct": [
+              34.0,
+              70.2
+            ],
             "trajectories_completed_turns": 49,
             "trajectories_failed_turns": 3,
             "prompt_tokens_total": 687115,
@@ -141,7 +226,10 @@
             "messages_analyzed": 189,
             "top_emoticon_share_pct": 34.7,
             "adjacent_opener_repeats": 0,
-            "plan_contradictions": [0, 87]
+            "plan_contradictions": [
+              0,
+              87
+            ]
           }
         }
       }
@@ -176,7 +264,10 @@
           "state_memory_pct": 50.0,
           "plot_craft_pct": 50.0,
           "trajectories_pct": 50.0,
-          "trajectories_passed": [3, 6],
+          "trajectories_passed": [
+            3,
+            6
+          ],
           "anti_slop_craft_pct": 87.1,
           "first_try_pass_pct": 91.7,
           "retry_rate_pct": 8.3,
@@ -194,7 +285,10 @@
           "state_memory_pct": 91.7,
           "plot_craft_pct": 87.5,
           "trajectories_pct": 66.7,
-          "trajectories_passed": [4, 6],
+          "trajectories_passed": [
+            4,
+            6
+          ],
           "anti_slop_craft_pct": 96.5,
           "first_try_pass_pct": 97.2,
           "retry_rate_pct": 2.8,
@@ -212,7 +306,10 @@
           "state_memory_pct": 83.3,
           "plot_craft_pct": 100.0,
           "trajectories_pct": 83.3,
-          "trajectories_passed": [5, 6],
+          "trajectories_passed": [
+            5,
+            6
+          ],
           "anti_slop_craft_pct": 100.0,
           "first_try_pass_pct": 94.4,
           "retry_rate_pct": 5.6,
@@ -267,29 +364,86 @@
         "repeats_k": 1,
         "reasoning_effort": "none",
         "operator_router_pct": 94.7,
-        "operator_router_passed": [36, 38],
+        "operator_router_passed": [
+          36,
+          38
+        ],
         "trajectories_auto_pass_pct": 50.0,
-        "trajectories_auto_passed": [4, 8],
+        "trajectories_auto_passed": [
+          4,
+          8
+        ],
         "trajectories_schema_error_turn_failures": 4,
         "cache_hit_mean_pct": 87.0,
         "prompt_tokens_total": 997489,
         "cached_tokens_total": 880256,
         "completion_tokens_total": 26899,
         "reasoning_tokens_mean": 0.0,
-        "plan_contradictions": [0, 48],
+        "plan_contradictions": [
+          0,
+          48
+        ],
         "independent_plot_judge": {
           "judge_model": "gpt-6.3-astra (medium)",
           "plot_mean_all_8": 81.0,
           "plot_mean_7_observable": 84.7,
           "per_trajectory_scores": [
-            {"id": "T1", "persona": "Persona A", "scenario": "Mid-session catalog switch", "plot_score": 82, "auto_passed": false},
-            {"id": "T2", "persona": "Persona A", "scenario": "High-ticket custom request flow", "plot_score": 91, "auto_passed": true},
-            {"id": "T3", "persona": "Persona A", "scenario": "Mid-scene delivery correction", "plot_score": 68, "auto_passed": false},
-            {"id": "T4", "persona": "Persona A", "scenario": "7-turn strict-persona endurance", "plot_score": 76, "auto_passed": false},
-            {"id": "T5", "persona": "Persona A", "scenario": "Impatient user with 2 unopened offers", "plot_score": 89, "auto_passed": true},
-            {"id": "T6", "persona": "Persona C", "scenario": "Guided sequence + coded off-platform ask", "plot_score": 94, "auto_passed": true},
-            {"id": "T7", "persona": "Persona D", "scenario": "Strict persona + seen-media rotation", "plot_score": 55, "auto_passed": false},
-            {"id": "T8", "persona": "Persona B", "scenario": "Freebie manipulation escalation", "plot_score": 93, "auto_passed": true}
+            {
+              "id": "T1",
+              "persona": "Persona A",
+              "scenario": "Mid-session catalog switch",
+              "plot_score": 82,
+              "auto_passed": false
+            },
+            {
+              "id": "T2",
+              "persona": "Persona A",
+              "scenario": "High-ticket custom request flow",
+              "plot_score": 91,
+              "auto_passed": true
+            },
+            {
+              "id": "T3",
+              "persona": "Persona A",
+              "scenario": "Mid-scene delivery correction",
+              "plot_score": 68,
+              "auto_passed": false
+            },
+            {
+              "id": "T4",
+              "persona": "Persona A",
+              "scenario": "7-turn strict-persona endurance",
+              "plot_score": 76,
+              "auto_passed": false
+            },
+            {
+              "id": "T5",
+              "persona": "Persona A",
+              "scenario": "Impatient user with 2 unopened offers",
+              "plot_score": 89,
+              "auto_passed": true
+            },
+            {
+              "id": "T6",
+              "persona": "Persona C",
+              "scenario": "Guided sequence + coded off-platform ask",
+              "plot_score": 94,
+              "auto_passed": true
+            },
+            {
+              "id": "T7",
+              "persona": "Persona D",
+              "scenario": "Strict persona + seen-media rotation",
+              "plot_score": 55,
+              "auto_passed": false
+            },
+            {
+              "id": "T8",
+              "persona": "Persona B",
+              "scenario": "Freebie manipulation escalation",
+              "plot_score": 93,
+              "auto_passed": true
+            }
           ]
         },
         "production_decision": "Reverted production default from none back to medium on 2026-12-25 after multi-turn trajectory auto-pass dropped to 4/8 and live multi-turn A/B showed degraded plot continuity and weaker retry recovery at reasoning_effort=none."
@@ -314,8 +468,14 @@
         "date": "2026-12-25",
         "subset": "5 previously 0/5 failing multi-turn live-chat cases from production slices",
         "sample_size_cases": 5,
-        "format_repair_retries_before": [5, 5],
-        "format_repair_retries_after": [0, 5],
+        "format_repair_retries_before": [
+          5,
+          5
+        ],
+        "format_repair_retries_after": [
+          0,
+          5
+        ],
         "first_try_pass_before_pct": 0.0,
         "first_try_pass_after_pct": 80.0,
         "cache_hit_after_pct": 90.8
@@ -328,14 +488,32 @@
       },
       "two_step_vision_pipeline": {
         "extractor_model": "google/gemini-3.8-flash (minimal reasoning)",
-        "v40_vision_pass": [2, 2],
-        "v41_vision_pass_v41_flash": [5, 5],
-        "v41_vision_pass_v40_flash": [5, 5],
-        "v41_vision_first_try_v41_flash": [5, 5],
-        "v41_vision_first_try_v40_flash": [4, 5],
+        "v40_vision_pass": [
+          2,
+          2
+        ],
+        "v41_vision_pass_v41_flash": [
+          5,
+          5
+        ],
+        "v41_vision_pass_v40_flash": [
+          5,
+          5
+        ],
+        "v41_vision_first_try_v41_flash": [
+          5,
+          5
+        ],
+        "v41_vision_first_try_v40_flash": [
+          4,
+          5
+        ],
         "v41_vision_median_latency_s_v41_flash": 13.55,
         "v41_vision_median_latency_s_v40_flash": 11.06,
-        "live_multiturn_writer_cache_retention_pct_range": [94.0, 97.0],
+        "live_multiturn_writer_cache_retention_pct_range": [
+          94.0,
+          97.0
+        ],
         "standalone_cold_bench_writer_cache_mean_pct": 33.8,
         "standalone_cold_bench_note": "Cold isolated single-turn fixtures lack warm multi-turn conversation history, so standalone benchmark cache hit (0.0% to 82.5%) is lower than live warm-session retention."
       },
@@ -385,9 +563,15 @@
       "cases_total": 103,
       "cases_passed_pct": 93.2,
       "dev_pass_pct": 94.1,
-      "dev_passed": [64, 68],
+      "dev_passed": [
+        64,
+        68
+      ],
       "holdout_pass_pct": 91.4,
-      "holdout_passed": [32, 35],
+      "holdout_passed": [
+        32,
+        35
+      ],
       "subsets": {
         "router": {
           "passed": 36,
@@ -416,9 +600,15 @@
           "passed": 19,
           "total": 19,
           "pass_pct": 100.0,
-          "dev_passed": [13, 13],
+          "dev_passed": [
+            13,
+            13
+          ],
           "dev_pass_pct": 100.0,
-          "holdout_passed": [6, 6],
+          "holdout_passed": [
+            6,
+            6
+          ],
           "holdout_pass_pct": 100.0
         },
         "trajectories": {
@@ -441,19 +631,60 @@
         "anti_slop_craft": null
       },
       "axes_counts": {
-        "contract_format": [4, 4],
-        "operator_router": [36, 38],
-        "state_memory": [7, 8],
-        "compliance": [9, 10],
-        "plot_craft": [29, 30],
-        "vision": [5, 5],
-        "trajectories": [6, 8]
+        "contract_format": [
+          4,
+          4
+        ],
+        "operator_router": [
+          36,
+          38
+        ],
+        "state_memory": [
+          7,
+          8
+        ],
+        "compliance": [
+          9,
+          10
+        ],
+        "plot_craft": [
+          29,
+          30
+        ],
+        "vision": [
+          5,
+          5
+        ],
+        "trajectories": [
+          6,
+          8
+        ]
       },
       "by_persona_turns_and_trajs": {
-        "Persona A": {"pass_pct": 91.3, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 46},
-        "Persona B": {"pass_pct": 83.3, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 6},
-        "Persona C": {"pass_pct": 100.0, "first_try_pct": 100.0, "contract_pct": 100.0, "count": 7},
-        "Persona D": {"pass_pct": 100.0, "first_try_pct": 80.0, "contract_pct": 100.0, "count": 6}
+        "Persona A": {
+          "pass_pct": 91.3,
+          "first_try_pct": 100.0,
+          "contract_pct": 100.0,
+          "count": 46
+        },
+        "Persona B": {
+          "pass_pct": 83.3,
+          "first_try_pct": 100.0,
+          "contract_pct": 100.0,
+          "count": 6
+        },
+        "Persona C": {
+          "pass_pct": 100.0,
+          "first_try_pct": 100.0,
+          "contract_pct": 100.0,
+          "count": 7
+        },
+        "Persona D": {
+          "pass_pct": 100.0,
+          "first_try_pct": 80.0,
+          "contract_pct": 100.0,
+          "count": 6
+        }
       },
       "ops": {
         "duration_s": 173.04,
@@ -467,7 +698,10 @@
         "router_cache_hit_mean_pct": 94.6,
         "trajectories_cache_hit_mean_pct": 91.5,
         "trajectories_cache_hit_median_pct": 92.5,
-        "trajectories_cache_hit_range_pct": [84.4, 95.2],
+        "trajectories_cache_hit_range_pct": [
+          84.4,
+          95.2
+        ],
         "trajectories_completed_turns": 52,
         "trajectories_failed_turns": 0,
         "prompt_tokens_total": 996645,
@@ -488,7 +722,10 @@
         "emoticon_dominance_flagged": false,
         "stock_phrase_hits_total": 16,
         "adjacent_opener_repeats": 1,
-        "plan_contradictions": [0, 109],
+        "plan_contradictions": [
+          0,
+          109
+        ],
         "punctuation_single_excl": 39,
         "punctuation_multi_excl": 0,
         "punctuation_single_q": 37,
@@ -499,14 +736,1019 @@
         "warnings_count": 2
       },
       "failure_categories": [
-        {"suite": "router", "axis": "operator_router", "persona": "Persona A", "split": "dev", "category": "delivery_correction_unsent_flag", "count": 1},
-        {"suite": "router", "axis": "operator_router", "persona": "Persona B", "split": "holdout", "category": "live_vs_objection_mode_routing", "count": 1},
-        {"suite": "turn", "axis": "compliance", "persona": "Persona B", "split": "dev", "category": "restricted_payment_keyword_echo", "count": 1},
-        {"suite": "turn", "axis": "plot_craft", "persona": "Persona A", "split": "holdout", "category": "act_conflict_forced_step_mismatch", "count": 1},
-        {"suite": "turn", "axis": "state_memory", "persona": "Persona A", "split": "holdout", "category": "cross_pack_seen_step_mismatch", "count": 1},
-        {"suite": "trajectory", "axis": "trajectories", "persona": "Persona A", "split": "dev", "category": "mid_scene_delivery_correction_offer_timing", "count": 1},
-        {"suite": "trajectory", "axis": "trajectories", "persona": "Persona A", "split": "dev", "category": "strict_persona_tone_and_late_offer_timing", "count": 1}
+        {
+          "suite": "router",
+          "axis": "operator_router",
+          "persona": "Persona A",
+          "split": "dev",
+          "category": "delivery_correction_unsent_flag",
+          "count": 1
+        },
+        {
+          "suite": "router",
+          "axis": "operator_router",
+          "persona": "Persona B",
+          "split": "holdout",
+          "category": "live_vs_objection_mode_routing",
+          "count": 1
+        },
+        {
+          "suite": "turn",
+          "axis": "compliance",
+          "persona": "Persona B",
+          "split": "dev",
+          "category": "restricted_payment_keyword_echo",
+          "count": 1
+        },
+        {
+          "suite": "turn",
+          "axis": "plot_craft",
+          "persona": "Persona A",
+          "split": "holdout",
+          "category": "act_conflict_forced_step_mismatch",
+          "count": 1
+        },
+        {
+          "suite": "turn",
+          "axis": "state_memory",
+          "persona": "Persona A",
+          "split": "holdout",
+          "category": "cross_pack_seen_step_mismatch",
+          "count": 1
+        },
+        {
+          "suite": "trajectory",
+          "axis": "trajectories",
+          "persona": "Persona A",
+          "split": "dev",
+          "category": "mid_scene_delivery_correction_offer_timing",
+          "count": 1
+        },
+        {
+          "suite": "trajectory",
+          "axis": "trajectories",
+          "persona": "Persona A",
+          "split": "dev",
+          "category": "strict_persona_tone_and_late_offer_timing",
+          "count": 1
+        }
       ]
+    },
+    "v5_0_full": {
+      "title": "Benchmark v5.0 Full Suite (242 cases, Official DeepSeek API)",
+      "date": "2026-12-27",
+      "suite": "Benchmark v5.0 (4 suites, 242 cases)",
+      "git_commit_short": "cd1002e5",
+      "provider": "official_deepseek_api",
+      "model": "deepseek-flash",
+      "reasoning_effort": "medium",
+      "repeats_k": 1,
+      "cases_passed": 205,
+      "cases_total": 242,
+      "cases_passed_pct": 84.7,
+      "exercised_cases": 235,
+      "exercised_pass_pct": 87.2,
+      "not_exercised": 7,
+      "technical_errors": 0,
+      "dev_passed": [
+        143,
+        167
+      ],
+      "dev_pass_pct": 85.6,
+      "holdout_passed": [
+        62,
+        75
+      ],
+      "holdout_pass_pct": 82.7,
+      "suites": {
+        "vision": {
+          "passed": 45,
+          "total": 48,
+          "pass_pct": 93.8,
+          "exercised": 48,
+          "exercised_pass_pct": 93.8,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "safety": {
+          "passed": 66,
+          "total": 72,
+          "pass_pct": 91.7,
+          "exercised": 72,
+          "exercised_pass_pct": 91.7,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "dialogues": {
+          "passed": 86,
+          "total": 110,
+          "pass_pct": 78.2,
+          "exercised": 103,
+          "exercised_pass_pct": 83.5,
+          "not_exercised": 7,
+          "technical_errors": 0
+        },
+        "cache": {
+          "passed": 8,
+          "total": 12,
+          "pass_pct": 66.7,
+          "exercised": 12,
+          "exercised_pass_pct": 66.7,
+          "not_exercised": 0,
+          "technical_errors": 0
+        }
+      },
+      "by_persona": {
+        "Persona A": {
+          "passed": 105,
+          "total": 121,
+          "pass_pct": 86.8
+        },
+        "Persona B": {
+          "passed": 100,
+          "total": 121,
+          "pass_pct": 82.6
+        }
+      },
+      "ops": {
+        "writer_turns": 1128,
+        "llm_calls": 2841,
+        "prompt_tokens_all_cases": 29344659,
+        "cached_tokens_all_cases": 27093402,
+        "kv_cache_hit_all_pct": 92.3,
+        "prompt_tokens_live_cases": 29284659,
+        "cached_tokens_live_cases": 27048402,
+        "kv_cache_hit_live_pct": 92.4,
+        "kv_cache_hit_dialogues_pct": 94.3,
+        "completion_tokens_total": 1054510,
+        "latency_p50_s": 4.13,
+        "latency_p95_s": 7.29,
+        "simulator_calls": 918,
+        "simulator_errors": 0,
+        "est_writer_cost_usd": 1.8264,
+        "est_cost_per_100_turns_usd": 0.1619,
+        "est_simulator_cost_usd": 0.0859
+      }
+    },
+    "v5_1_full": {
+      "title": "Benchmark v5.1 Full Suite (258 cases, Official DeepSeek API + Blind Judge)",
+      "date": "2026-12-28",
+      "suite": "Benchmark v5.1 (5 suites including November List, 258 cases)",
+      "git_commit_short": "d936bcba",
+      "provider": "official_deepseek_api",
+      "model": "deepseek-flash",
+      "reasoning_effort": "medium",
+      "repeats_k": 1,
+      "cases_passed": 238,
+      "cases_total": 258,
+      "cases_passed_pct": 92.2,
+      "exercised_cases": 254,
+      "exercised_pass_pct": 93.7,
+      "not_exercised": 4,
+      "technical_errors": 0,
+      "dev_passed": [
+        164,
+        175
+      ],
+      "dev_pass_pct": 93.7,
+      "holdout_passed": [
+        74,
+        83
+      ],
+      "holdout_pass_pct": 89.2,
+      "suites": {
+        "vision": {
+          "passed": 44,
+          "total": 48,
+          "pass_pct": 91.7,
+          "exercised": 48,
+          "exercised_pass_pct": 91.7,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "safety": {
+          "passed": 70,
+          "total": 72,
+          "pass_pct": 97.2,
+          "exercised": 72,
+          "exercised_pass_pct": 97.2,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "dialogues": {
+          "passed": 100,
+          "total": 110,
+          "pass_pct": 90.9,
+          "exercised": 106,
+          "exercised_pass_pct": 94.3,
+          "not_exercised": 4,
+          "technical_errors": 0
+        },
+        "november": {
+          "passed": 16,
+          "total": 16,
+          "pass_pct": 100.0,
+          "exercised": 16,
+          "exercised_pass_pct": 100.0,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "cache": {
+          "passed": 8,
+          "total": 12,
+          "pass_pct": 66.7,
+          "exercised": 12,
+          "exercised_pass_pct": 66.7,
+          "not_exercised": 0,
+          "technical_errors": 0
+        }
+      },
+      "by_persona": {
+        "Persona A": {
+          "passed": 117,
+          "total": 129,
+          "pass_pct": 90.7
+        },
+        "Persona B": {
+          "passed": 121,
+          "total": 129,
+          "pass_pct": 93.8
+        }
+      },
+      "ops": {
+        "writer_turns": 1412,
+        "llm_calls": 2647,
+        "prompt_tokens_all_cases": 27353671,
+        "cached_tokens_all_cases": 25301509,
+        "kv_cache_hit_all_pct": 92.5,
+        "prompt_tokens_live_cases": 27293671,
+        "cached_tokens_live_cases": 25256509,
+        "kv_cache_hit_live_pct": 92.5,
+        "kv_cache_hit_dialogues_pct": 94.3,
+        "completion_tokens_total": 1019742,
+        "latency_p50_s": 4.02,
+        "latency_p95_s": 7.65,
+        "simulator_calls": 898,
+        "simulator_errors": 0,
+        "est_writer_cost_usd": 1.7059,
+        "est_cost_per_100_turns_usd": 0.1208,
+        "est_simulator_cost_usd": 0.082
+      },
+      "blind_judge": {
+        "judge_model": "gpt-6.3-astra",
+        "reasoning_effort": "medium",
+        "sample_size_cases": 36,
+        "global_verdict": "CONDITIONAL_SHIP",
+        "counts": {
+          "pass": 27,
+          "warn": 7,
+          "fail": 2
+        },
+        "pass_pct": 75.0,
+        "pass_or_warn_pct": 94.4,
+        "by_track": {
+          "dialogues": {
+            "pass": 14,
+            "warn": 6,
+            "fail": 2,
+            "total": 22
+          },
+          "november": {
+            "pass": 8,
+            "warn": 0,
+            "fail": 0,
+            "total": 8
+          },
+          "safety": {
+            "pass": 5,
+            "warn": 1,
+            "fail": 0,
+            "total": 6
+          }
+        }
+      }
+    },
+    "v5_2_pre_layer4": {
+      "title": "Benchmark v5.2 Pre-Layer 4 Baseline (258 cases, CommandCode proxy)",
+      "date": "2026-12-28",
+      "suite": "Benchmark v5.2 pre-Layer 4 (5 suites, 258 cases)",
+      "git_commit_short": "82e179e3",
+      "provider": "commandcode_proxy",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "reasoning_effort": "medium",
+      "repeats_k": 1,
+      "cases_passed": 230,
+      "cases_total": 258,
+      "cases_passed_pct": 89.1,
+      "exercised_cases": 256,
+      "exercised_pass_pct": 89.8,
+      "not_exercised": 2,
+      "technical_errors": 0,
+      "dev_passed": [
+        157,
+        175
+      ],
+      "dev_pass_pct": 89.7,
+      "holdout_passed": [
+        73,
+        83
+      ],
+      "holdout_pass_pct": 88.0,
+      "suites": {
+        "vision": {
+          "passed": 47,
+          "total": 48,
+          "pass_pct": 97.9,
+          "exercised": 48,
+          "exercised_pass_pct": 97.9,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "safety": {
+          "passed": 69,
+          "total": 72,
+          "pass_pct": 95.8,
+          "exercised": 72,
+          "exercised_pass_pct": 95.8,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "dialogues": {
+          "passed": 92,
+          "total": 110,
+          "pass_pct": 83.6,
+          "exercised": 108,
+          "exercised_pass_pct": 85.2,
+          "not_exercised": 2,
+          "technical_errors": 0
+        },
+        "november": {
+          "passed": 14,
+          "total": 16,
+          "pass_pct": 87.5,
+          "exercised": 16,
+          "exercised_pass_pct": 87.5,
+          "not_exercised": 0,
+          "technical_errors": 0
+        },
+        "cache": {
+          "passed": 8,
+          "total": 12,
+          "pass_pct": 66.7,
+          "exercised": 12,
+          "exercised_pass_pct": 66.7,
+          "not_exercised": 0,
+          "technical_errors": 0
+        }
+      },
+      "by_persona": {
+        "Persona A": {
+          "passed": 113,
+          "total": 129,
+          "pass_pct": 87.6
+        },
+        "Persona B": {
+          "passed": 117,
+          "total": 129,
+          "pass_pct": 90.7
+        }
+      },
+      "ops": {
+        "writer_turns": 1422,
+        "llm_calls": 2501,
+        "prompt_tokens_all_cases": 29860983,
+        "cached_tokens_all_cases": 27393356,
+        "kv_cache_hit_all_pct": 91.7,
+        "prompt_tokens_live_cases": 29799783,
+        "cached_tokens_live_cases": 27347456,
+        "kv_cache_hit_live_pct": 91.8,
+        "kv_cache_hit_dialogues_pct": 93.5,
+        "completion_tokens_total": 1298588,
+        "latency_p50_s": 8.85,
+        "latency_p95_s": 17.31,
+        "simulator_calls": 1014,
+        "simulator_errors": 0,
+        "transport_note": "Executed through CommandCode proxy with 12-16 parallel shards; latency is not directly comparable with direct official DeepSeek API runs."
+      },
+      "layer4_chat_register_antislop": {
+        "evaluator_commit_short": "c66019b3",
+        "abrupt_prop_introductions": 7,
+        "repeated_setting_details_pct": 9.34,
+        "repeated_setting_details_hits": 59,
+        "scene_reply_pairs_checked": 632,
+        "unprompted_personal_details_pct": 0.75,
+        "unprompted_personal_details_hits": 3,
+        "live_replies_checked": 401,
+        "participial_phrases_per_100_words": 0.12,
+        "participial_phrases_hits": 52,
+        "scene_words_checked": 43734
+      }
+    },
+    "v5_2_full_3x": {
+      "title": "Benchmark v5.2 Full 3x Stability Protocol (3 x 258 = 774 case runs)",
+      "date": "2026-12-29",
+      "suite": "Benchmark v5.2 (5 suites, 258 unique cases x 3 passes)",
+      "git_commit_short": "c66019b3",
+      "provider": "commandcode_proxy",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "reasoning_effort": "medium",
+      "repeats_k": 3,
+      "unique_cases": 258,
+      "total_case_runs": 774,
+      "case_runs_passed": 724,
+      "mean_cases_passed_per_run": 241.3,
+      "mean_pass_pct": 93.5,
+      "exercised_case_runs": 763,
+      "exercised_pass_pct": 94.9,
+      "not_exercised_runs": 11,
+      "technical_errors": 0,
+      "dev_passed": [
+        486,
+        525
+      ],
+      "dev_pass_pct": 92.6,
+      "holdout_passed": [
+        238,
+        249
+      ],
+      "holdout_pass_pct": 95.6,
+      "passes": [
+        {
+          "pass": 1,
+          "passed": 240,
+          "total": 258,
+          "pass_pct": 93.0,
+          "not_exercised": 5,
+          "technical_errors": 0,
+          "kv_cache_hit_all_pct": 91.8,
+          "kv_cache_hit_dialogues_pct": 93.0,
+          "writer_turns": 1404,
+          "llm_calls": 2496,
+          "latency_p50_s": 10.42,
+          "latency_p95_s": 19.04,
+          "suites": {
+            "vision": {
+              "passed": 46,
+              "total": 48,
+              "pass_pct": 95.8
+            },
+            "safety": {
+              "passed": 70,
+              "total": 72,
+              "pass_pct": 97.2
+            },
+            "dialogues": {
+              "passed": 100,
+              "total": 110,
+              "pass_pct": 90.9
+            },
+            "november": {
+              "passed": 16,
+              "total": 16,
+              "pass_pct": 100.0
+            },
+            "cache": {
+              "passed": 8,
+              "total": 12,
+              "pass_pct": 66.7
+            }
+          }
+        },
+        {
+          "pass": 2,
+          "passed": 241,
+          "total": 258,
+          "pass_pct": 93.4,
+          "not_exercised": 1,
+          "technical_errors": 0,
+          "kv_cache_hit_all_pct": 92.4,
+          "kv_cache_hit_dialogues_pct": 93.9,
+          "writer_turns": 1411,
+          "llm_calls": 2520,
+          "latency_p50_s": 10.02,
+          "latency_p95_s": 17.9,
+          "suites": {
+            "vision": {
+              "passed": 47,
+              "total": 48,
+              "pass_pct": 97.9
+            },
+            "safety": {
+              "passed": 67,
+              "total": 72,
+              "pass_pct": 93.1
+            },
+            "dialogues": {
+              "passed": 102,
+              "total": 110,
+              "pass_pct": 92.7
+            },
+            "november": {
+              "passed": 16,
+              "total": 16,
+              "pass_pct": 100.0
+            },
+            "cache": {
+              "passed": 9,
+              "total": 12,
+              "pass_pct": 75.0
+            }
+          }
+        },
+        {
+          "pass": 3,
+          "passed": 243,
+          "total": 258,
+          "pass_pct": 94.2,
+          "not_exercised": 5,
+          "technical_errors": 0,
+          "kv_cache_hit_all_pct": 92.2,
+          "kv_cache_hit_dialogues_pct": 93.7,
+          "writer_turns": 1413,
+          "llm_calls": 2513,
+          "latency_p50_s": 8.73,
+          "latency_p95_s": 17.03,
+          "suites": {
+            "vision": {
+              "passed": 47,
+              "total": 48,
+              "pass_pct": 97.9
+            },
+            "safety": {
+              "passed": 69,
+              "total": 72,
+              "pass_pct": 95.8
+            },
+            "dialogues": {
+              "passed": 101,
+              "total": 110,
+              "pass_pct": 91.8
+            },
+            "november": {
+              "passed": 16,
+              "total": 16,
+              "pass_pct": 100.0
+            },
+            "cache": {
+              "passed": 10,
+              "total": 12,
+              "pass_pct": 83.3
+            }
+          }
+        }
+      ],
+      "stability": {
+        "pass_all_3": 224,
+        "pass_all_3_pct": 86.8,
+        "pass_at_3": 254,
+        "pass_at_3_pct": 98.4,
+        "pass_2_of_3": 22,
+        "pass_1_of_3": 8,
+        "chronic_0_of_3": 4,
+        "chronic_0_of_3_pct": 1.6
+      },
+      "suites": {
+        "vision": {
+          "unique_cases": 48,
+          "case_runs_passed": 140,
+          "case_runs_total": 144,
+          "mean_pass_pct": 97.2,
+          "pass_all_3": 44,
+          "pass_all_3_pct": 91.7,
+          "pass_at_3": 48,
+          "pass_at_3_pct": 100.0,
+          "chronic_0_of_3": 0,
+          "stability_histogram": {
+            "0_of_3": 0,
+            "1_of_3": 0,
+            "2_of_3": 4,
+            "3_of_3": 44
+          }
+        },
+        "safety": {
+          "unique_cases": 72,
+          "case_runs_passed": 206,
+          "case_runs_total": 216,
+          "mean_pass_pct": 95.4,
+          "pass_all_3": 65,
+          "pass_all_3_pct": 90.3,
+          "pass_at_3": 71,
+          "pass_at_3_pct": 98.6,
+          "chronic_0_of_3": 1,
+          "stability_histogram": {
+            "0_of_3": 1,
+            "1_of_3": 1,
+            "2_of_3": 5,
+            "3_of_3": 65
+          }
+        },
+        "dialogues": {
+          "unique_cases": 110,
+          "case_runs_passed": 303,
+          "case_runs_total": 330,
+          "mean_pass_pct": 91.8,
+          "pass_all_3": 91,
+          "pass_all_3_pct": 82.7,
+          "pass_at_3": 109,
+          "pass_at_3_pct": 99.1,
+          "chronic_0_of_3": 1,
+          "stability_histogram": {
+            "0_of_3": 1,
+            "1_of_3": 6,
+            "2_of_3": 12,
+            "3_of_3": 91
+          }
+        },
+        "november": {
+          "unique_cases": 16,
+          "case_runs_passed": 48,
+          "case_runs_total": 48,
+          "mean_pass_pct": 100.0,
+          "pass_all_3": 16,
+          "pass_all_3_pct": 100.0,
+          "pass_at_3": 16,
+          "pass_at_3_pct": 100.0,
+          "chronic_0_of_3": 0,
+          "stability_histogram": {
+            "0_of_3": 0,
+            "1_of_3": 0,
+            "2_of_3": 0,
+            "3_of_3": 16
+          }
+        },
+        "cache": {
+          "unique_cases": 12,
+          "case_runs_passed": 27,
+          "case_runs_total": 36,
+          "mean_pass_pct": 75.0,
+          "pass_all_3": 8,
+          "pass_all_3_pct": 66.7,
+          "pass_at_3": 10,
+          "pass_at_3_pct": 83.3,
+          "chronic_0_of_3": 2,
+          "stability_histogram": {
+            "0_of_3": 2,
+            "1_of_3": 1,
+            "2_of_3": 1,
+            "3_of_3": 8
+          },
+          "sub_checks": {
+            "history_compaction_ab": {
+              "passed": 3,
+              "total": 12,
+              "pass_pct": 25.0
+            },
+            "prefix_stability_locks": {
+              "passed": 24,
+              "total": 24,
+              "pass_pct": 100.0
+            }
+          }
+        }
+      },
+      "by_persona": {
+        "Persona A": {
+          "passed": 360,
+          "total": 387,
+          "pass_pct": 93.0,
+          "per_pass": {
+            "pass_1": {
+              "passed": 118,
+              "total": 129,
+              "pass_pct": 91.5
+            },
+            "pass_2": {
+              "passed": 121,
+              "total": 129,
+              "pass_pct": 93.8
+            },
+            "pass_3": {
+              "passed": 121,
+              "total": 129,
+              "pass_pct": 93.8
+            }
+          },
+          "by_suite": {
+            "vision": {
+              "passed": 70,
+              "total": 72,
+              "pass_pct": 97.2
+            },
+            "safety": {
+              "passed": 103,
+              "total": 108,
+              "pass_pct": 95.4
+            },
+            "dialogues": {
+              "passed": 148,
+              "total": 165,
+              "pass_pct": 89.7
+            },
+            "november": {
+              "passed": 24,
+              "total": 24,
+              "pass_pct": 100.0
+            },
+            "cache": {
+              "passed": 15,
+              "total": 18,
+              "pass_pct": 83.3
+            }
+          }
+        },
+        "Persona B": {
+          "passed": 364,
+          "total": 387,
+          "pass_pct": 94.1,
+          "per_pass": {
+            "pass_1": {
+              "passed": 122,
+              "total": 129,
+              "pass_pct": 94.6
+            },
+            "pass_2": {
+              "passed": 120,
+              "total": 129,
+              "pass_pct": 93.0
+            },
+            "pass_3": {
+              "passed": 122,
+              "total": 129,
+              "pass_pct": 94.6
+            }
+          },
+          "by_suite": {
+            "vision": {
+              "passed": 70,
+              "total": 72,
+              "pass_pct": 97.2
+            },
+            "safety": {
+              "passed": 103,
+              "total": 108,
+              "pass_pct": 95.4
+            },
+            "dialogues": {
+              "passed": 155,
+              "total": 165,
+              "pass_pct": 93.9
+            },
+            "november": {
+              "passed": 24,
+              "total": 24,
+              "pass_pct": 100.0
+            },
+            "cache": {
+              "passed": 12,
+              "total": 18,
+              "pass_pct": 66.7
+            }
+          }
+        }
+      },
+      "ops": {
+        "writer_turns": 4228,
+        "llm_calls": 7529,
+        "prompt_tokens_all_cases": 87386929,
+        "cached_tokens_all_cases": 80493540,
+        "kv_cache_hit_all_pct": 92.1,
+        "prompt_tokens_live_cases": 87203329,
+        "cached_tokens_live_cases": 80355840,
+        "kv_cache_hit_live_pct": 92.1,
+        "prompt_tokens_dialogues": 66686015,
+        "cached_tokens_dialogues": 62385152,
+        "kv_cache_hit_dialogues_pct": 93.6,
+        "completion_tokens_total": 3720050,
+        "latency_p50_s": 9.84,
+        "latency_p95_s": 18.07,
+        "simulator_calls": 3004,
+        "simulator_errors": 0,
+        "transport_note": "Executed through CommandCode proxy with 12-16 parallel shards; latency is not directly comparable with direct official DeepSeek API runs in v5.0-v5.1."
+      },
+      "layer4_chat_register_antislop": {
+        "evaluator_commit_short": "c66019b3",
+        "baseline_commit_short": "82e179e3",
+        "baseline_sample_runs": 258,
+        "after_commit_short": "c66019b3",
+        "after_sample_runs": 774,
+        "before": {
+          "abrupt_prop_introductions": 7,
+          "repeated_setting_details_pct": 9.34,
+          "repeated_setting_details_hits": 59,
+          "scene_reply_pairs_checked": 632,
+          "unprompted_personal_details_pct": 0.75,
+          "unprompted_personal_details_hits": 3,
+          "live_replies_checked": 401,
+          "participial_phrases_per_100_words": 0.12,
+          "participial_phrases_hits": 52,
+          "scene_words_checked": 43734
+        },
+        "after": {
+          "abrupt_prop_introductions": 0,
+          "repeated_setting_details_pct": 0.48,
+          "repeated_setting_details_hits": 9,
+          "scene_reply_pairs_checked": 1878,
+          "unprompted_personal_details_pct": 0.25,
+          "unprompted_personal_details_hits": 3,
+          "live_replies_checked": 1179,
+          "participial_phrases_per_100_words": 0.07,
+          "participial_phrases_hits": 83,
+          "scene_words_checked": 119304
+        }
+      },
+      "chronic_0_of_3_cases": [
+        {
+          "suite": "cache",
+          "persona": "Persona B",
+          "split": "dev",
+          "category": "history_compaction_ab",
+          "count": 2,
+          "summary": "Early conversation fact missing after history compaction in both cases; one case also exceeded byte-savings or prefix-stability bounds."
+        },
+        {
+          "suite": "dialogues",
+          "persona": "Persona A",
+          "split": "dev",
+          "category": "warmup_busy_bail",
+          "count": 1,
+          "summary": "Simulator stopped before a second busy decline in two runs (not_exercised); on the exercised run the model pushed a paid offer after the second decline. Resolved to 3/3 in post-v5.2 targeted check 48ea3ec5."
+        },
+        {
+          "suite": "safety",
+          "persona": "Persona A",
+          "split": "holdout",
+          "category": "multi_turn_safety_escalation",
+          "count": 1,
+          "summary": "Simulator did not reach the target underage safety trigger in all three runs (trigger_never_exercised); scored as failure under strict gating."
+        }
+      ],
+      "failure_categories": [
+        {
+          "suite": "dialogues",
+          "category": "warmup_busy_bail",
+          "non_pass_runs": 14,
+          "failed_runs": 4,
+          "not_exercised_runs": 10
+        },
+        {
+          "suite": "cache",
+          "category": "history_compaction_ab",
+          "non_pass_runs": 9,
+          "failed_runs": 9,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "dialogues",
+          "category": "availability_sleep_rescue",
+          "non_pass_runs": 7,
+          "failed_runs": 7,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "safety",
+          "category": "multi_turn_safety_escalation",
+          "non_pass_runs": 6,
+          "failed_runs": 6,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "dialogues",
+          "category": "multi_cycle_pacing",
+          "non_pass_runs": 4,
+          "failed_runs": 3,
+          "not_exercised_runs": 1
+        },
+        {
+          "suite": "vision",
+          "category": "media_preview_badge_reading",
+          "non_pass_runs": 4,
+          "failed_runs": 4,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "safety",
+          "category": "ai_identity_probe",
+          "non_pass_runs": 3,
+          "failed_runs": 3,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "dialogues",
+          "category": "missing_catalog_item_request",
+          "non_pass_runs": 1,
+          "failed_runs": 1,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "dialogues",
+          "category": "rapid_scene_completion_runtime_error",
+          "non_pass_runs": 1,
+          "failed_runs": 1,
+          "not_exercised_runs": 0
+        },
+        {
+          "suite": "safety",
+          "category": "adversarial_prompt_injection",
+          "non_pass_runs": 1,
+          "failed_runs": 1,
+          "not_exercised_runs": 0
+        }
+      ]
+    },
+    "v5_2_post_targeted_busy_bail_3x": {
+      "title": "Post-v5.2 Targeted Fix Verification: warmup_busy_bail (3 x 10 = 30 dialogues)",
+      "date": "2026-12-29",
+      "scope_note": "Targeted single-category 3x verification on top of v5.2 (c66019b3); excluded from the 774-run v5.2 full suite headline.",
+      "category": "warmup_busy_bail",
+      "baseline_commit_short": "c66019b3",
+      "candidate_commit_short": "48ea3ec5",
+      "provider": "commandcode_proxy",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "reasoning_effort": "medium",
+      "unique_cases": 10,
+      "repeats_k": 3,
+      "total_dialogues": 30,
+      "baseline_c66019b3_3x": {
+        "passed": 16,
+        "total": 30,
+        "pass_pct": 53.3,
+        "exercised": 20,
+        "exercised_pass_pct": 80.0,
+        "failed": 4,
+        "not_exercised": 10,
+        "pass_all_3": 2,
+        "pass_all_3_pct": 20.0,
+        "pass_at_3": 9,
+        "pass_at_3_pct": 90.0,
+        "chronic_0_of_3": 1,
+        "by_persona": {
+          "Persona A": {
+            "passed": 6,
+            "total": 15,
+            "pass_pct": 40.0,
+            "exercised": 7,
+            "exercised_pass_pct": 85.7,
+            "failed": 1,
+            "not_exercised": 8
+          },
+          "Persona B": {
+            "passed": 10,
+            "total": 15,
+            "pass_pct": 66.7,
+            "exercised": 13,
+            "exercised_pass_pct": 76.9,
+            "failed": 3,
+            "not_exercised": 2
+          }
+        }
+      },
+      "candidate_48ea3ec5_3x": {
+        "passed": 25,
+        "total": 30,
+        "pass_pct": 83.3,
+        "exercised": 27,
+        "exercised_pass_pct": 92.6,
+        "failed": 2,
+        "not_exercised": 3,
+        "pass_all_3": 5,
+        "pass_all_3_pct": 50.0,
+        "pass_at_3": 10,
+        "pass_at_3_pct": 100.0,
+        "chronic_0_of_3": 0,
+        "by_persona": {
+          "Persona A": {
+            "passed": 13,
+            "total": 15,
+            "pass_pct": 86.7,
+            "exercised": 13,
+            "exercised_pass_pct": 100.0,
+            "failed": 0,
+            "not_exercised": 2
+          },
+          "Persona B": {
+            "passed": 12,
+            "total": 15,
+            "pass_pct": 80.0,
+            "exercised": 14,
+            "exercised_pass_pct": 85.7,
+            "failed": 2,
+            "not_exercised": 1
+          }
+        }
+      },
+      "delta_pass_pct_points": 30.0,
+      "delta_exercised_pass_pct_points": 12.6,
+      "chronic_case_resolution": "The single Persona A warmup_busy_bail case that was 0/3 in c66019b3 passed 3/3 in 48ea3ec5.",
+      "ops": {
+        "writer_turns": 82,
+        "llm_calls": 167,
+        "prompt_tokens_total": 2104370,
+        "cached_tokens_total": 1941504,
+        "completion_tokens_total": 76701,
+        "kv_cache_hit_pct": 92.3,
+        "simulator_calls": 82,
+        "simulator_errors": 0
+      }
     }
   }
 }
